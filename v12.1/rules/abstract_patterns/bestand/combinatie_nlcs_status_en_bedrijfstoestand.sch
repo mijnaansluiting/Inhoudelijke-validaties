@@ -23,7 +23,7 @@
 
         <assert id="objects-have-allowed-status"
             test="empty($disallowed_statuses)"
-            properties="rule-number severity">
+            properties="rule-number severity object-type object-id">
             <value-of select="ma:get-translation-and-replace-placeholders('invalid-status-for-bedrijfstoestand', [$bedrijfstoestand, string-join($allowed_statuses, ', '), string-join($disallowed_statuses, ', ')])"/>
         </assert>
     </rule>
