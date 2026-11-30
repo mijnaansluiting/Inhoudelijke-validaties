@@ -1,6 +1,6 @@
 # Validation Rules
 
-The full catalog of 37 Schematron content-validation rules (`R.1`–`R.41`;
+The full catalog of 39 Schematron content-validation rules (`R.1`–`R.43`;
 `R.16`–`R.19` don't exist). Source of truth: `<version>/doc/NLCSValidatieRegels.xml` (currently `v12.1/doc/NLCSValidatieRegels.xml`).
 Severity of each rule varies by [scope](../domain/scope-severity-model.md).
 Each rule records the NLCS++ XSD version in which it was last changed in
@@ -13,12 +13,14 @@ Each rule records the NLCS++ XSD version in which it was last changed in
 * [R.2](./R.2.md) - Checks that the NLCS Status values used by objects in the file are consistent with the Tekeningtype declared on the AprojectReferentie.
 * [R.35](./R.35.md) - Checks that a revision drawing file (Tekeningtype DEELREVISIE or EINDREVISIE) contains at least one Amaaiveldhoogte (ground level) object.
 * [R.40](./R.40.md) - Checks that AprojectReferentie has a Volgnummer value when Tekeningtype is DEELREVISIE or EINDREVISIE.
+* [R.42](./R.42.md) - Checks that an object's Status is allowed for its Bedrijfstoestand (operational state), for the 49 NLCS object types that carry a Bedrijfstoestand.
 
 ## Geometrie
 
 * [R.3](./R.3.md) - Checks that every point, line, and area geometry of every NLCS object in the file interacts with the project area of the AprojectReferentie.
 * [R.4](./R.4.md) - Checks that line and area-outline geometries respect the minimum/maximum distance between survey points and do not contain sharp kinks between segments.
 * [R.36](./R.36.md) - Checks that every content asset related to an Amantelbuis (duct) lies within a configurable maximum distance of that duct's line geometry.
+* [R.43](./R.43.md) - Applies the 10 cm–50 m segment-length requirement to every Aaanlegtechniek line, and to the cables, mantelbuizen and aarddraden within 1 m of an Aaanlegtechniek.
 
 ## Verplichte waarde (mandatory attributes)
 

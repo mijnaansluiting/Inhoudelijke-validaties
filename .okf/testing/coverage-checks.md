@@ -6,7 +6,7 @@ resource: scripts/check_rule_coverage.sh
 tags: testing
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-09T00:00:00Z
+  at: "2026-11-30T09:32:33Z"
 sources:
   - resource: "../../scripts/check_rule_coverage.sh"
     title: "check_rule_coverage.sh"
@@ -46,3 +46,19 @@ drifting apart:
   (Rule/Expected/Found/Missing/Extra) to `$GITHUB_STEP_SUMMARY` and fails CI
   on any mismatch. Runs as the last step of the `validate-rules` CI job,
   after fixtures have already been validated.
+
+  How it counts: *Found* is the distinct `object-type` property values of
+  the rule's failed asserts across **all** its `failing/` reports together.
+  Two things follow from this:
+  - Every type in `<validatieObjecten>` needs at least one failing fixture in
+    which an object of that type is flagged, and no failing fixture may flag
+    a type outside the list.
+  - The assert must declare `object-type` in its `properties`. Without it
+    Found stays empty and every listed type shows up as Missing.
+
+  `passing/` reports are not looked at. A rule whose list is `AlleObjecten`
+  or `Document` always counts as covered. That is why
+  [R.42](../rules/R.42.md) needed fixtures for 49 types once its
+  `AlleObjecten` became an explicit list. Types the abstract pattern's
+  context checks but the catalog doesn't list are only caught when a failing
+  fixture contains one (see [R.43](../rules/R.43.md)'s HSkabel).

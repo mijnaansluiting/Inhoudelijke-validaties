@@ -5,7 +5,7 @@ description: What NLCS++ is and why structural XSD validation isn't enough to gu
 tags: domain, nlcs
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-02T00:00:00Z
+  at: "2026-11-30T09:32:33Z"
 sources:
   - resource: "../../README.md"
     title: "README.md"
@@ -42,7 +42,7 @@ validations "on every device" that the netbeheerder itself runs.
 
 # The rule catalog
 
-The 37 rules (`R.1`–`R.41`, with gaps at `R.16`–`R.19`) are catalogued with
+The 39 rules (`R.1`–`R.43`, with gaps at `R.16`–`R.19`) are catalogued with
 their full Dutch definitions in a per-version catalog,
 `<version>/doc/NLCSValidatieRegels.xml` (rendered as
 HTML and published to GitHub Pages). Each rule has its own OKF concept under

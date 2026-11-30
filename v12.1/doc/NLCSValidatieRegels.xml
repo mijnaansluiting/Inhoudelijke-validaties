@@ -649,10 +649,58 @@
 				Status BESTAAND: IN BEDRIJF, RESERVE, VERLATEN
 				Status NIEUW: IN BEDRIJF, RESERVE
 				Status REVISIE: IN BEDRIJF, RESERVE, VERLATEN
-				STATUS VERWIJDERD: GEEN
+				Status VERWIJDERD: GEEN
 			</definitie>
 			<validatieObjecten>
-				<validatieObject><naam>AlleObjecten</naam></validatieObject>
+				<validatieObject><naam>Aaanlegtechniek</naam></validatieObject>
+				<validatieObject><naam>AbeschermingVlak</naam></validatieObject>
+				<validatieObject><naam>Akunstwerk</naam></validatieObject>
+				<validatieObject><naam>Amantelbuis</naam></validatieObject>
+				<validatieObject><naam>Eaarddraad</naam></validatieObject>
+				<validatieObject><naam>Eaardmof</naam></validatieObject>
+				<validatieObject><naam>Eaardpen</naam></validatieObject>
+				<validatieObject><naam>Eoliedrukinstallatie</naam></validatieObject>
+				<validatieObject><naam>Eoliedrukleiding</naam></validatieObject>
+				<validatieObject><naam>Gafsluiter</naam></validatieObject>
+				<validatieObject><naam>Gaftakzadel</naam></validatieObject>
+				<validatieObject><naam>GappendageOverig</naam></validatieObject>
+				<validatieObject><naam>Gblaasgatzadel</naam></validatieObject>
+				<validatieObject><naam>Geindstuk</naam></validatieObject>
+				<validatieObject><naam>Gisolatiestuk</naam></validatieObject>
+				<validatieObject><naam>Gleiding</naam></validatieObject>
+				<validatieObject><naam>Gleidingafblaas</naam></validatieObject>
+				<validatieObject><naam>Gmeetpunt</naam></validatieObject>
+				<validatieObject><naam>Gontspanningselement</naam></validatieObject>
+				<validatieObject><naam>Goverdrachtspunt</naam></validatieObject>
+				<validatieObject><naam>Govergangsstuk</naam></validatieObject>
+				<validatieObject><naam>Gsifon</naam></validatieObject>
+				<validatieObject><naam>Gstation</naam></validatieObject>
+				<validatieObject><naam>GtStuk</naam></validatieObject>
+				<validatieObject><naam>GverticaleBocht</naam></validatieObject>
+				<validatieObject><naam>HSkabel</naam></validatieObject>
+				<validatieObject><naam>HSmof</naam></validatieObject>
+				<validatieObject><naam>HSstation</naam></validatieObject>
+				<validatieObject><naam>KBanode</naam></validatieObject>
+				<validatieObject><naam>KBdrainage</naam></validatieObject>
+				<validatieObject><naam>KBgelijkrichter</naam></validatieObject>
+				<validatieObject><naam>KBmeetdraad</naam></validatieObject>
+				<validatieObject><naam>KBmeetpaal</naam></validatieObject>
+				<validatieObject><naam>KBobject</naam></validatieObject>
+				<validatieObject><naam>LSkabel</naam></validatieObject>
+				<validatieObject><naam>LSkast</naam></validatieObject>
+				<validatieObject><naam>LSmof</naam></validatieObject>
+				<validatieObject><naam>LSoverdrachtspunt</naam></validatieObject>
+				<validatieObject><naam>MSkabel</naam></validatieObject>
+				<validatieObject><naam>MSmof</naam></validatieObject>
+				<validatieObject><naam>MSoverdrachtspunt</naam></validatieObject>
+				<validatieObject><naam>MSstation</naam></validatieObject>
+				<validatieObject><naam>OVLoverdrachtspunt</naam></validatieObject>
+				<validatieObject><naam>Tbuis</naam></validatieObject>
+				<validatieObject><naam>TbuisAppendage</naam></validatieObject>
+				<validatieObject><naam>Tkabel</naam></validatieObject>
+				<validatieObject><naam>Tmof</naam></validatieObject>
+				<validatieObject><naam>Toverdrachtspunt</naam></validatieObject>
+				<validatieObject><naam>Tstation</naam></validatieObject>
 			</validatieObjecten>
 			<laatstGewijzigd>v12.1</laatstGewijzigd>
 		</validatieRegel>

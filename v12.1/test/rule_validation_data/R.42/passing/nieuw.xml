@@ -13,17 +13,689 @@
         <Geometry></Geometry>
     </AprojectReferentie>
 
-    <MSkabel>
+    <Aaanlegtechniek>
         <ID>B</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <Aaanlegtechniek>
+        <ID>C</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <AbeschermingVlak>
+        <ID>D</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <AbeschermingVlak>
+        <ID>E</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <Akunstwerk>
+        <ID>F</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Akunstwerk>
+        <ID>G</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Amantelbuis>
+        <ID>H</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Amantelbuis>
+        <ID>I</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Eaarddraad>
+        <ID>J</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaarddraad>
+        <ID>K</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaardmof>
+        <ID>L</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardmof>
+        <ID>M</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardpen>
+        <ID>N</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eaardpen>
+        <ID>O</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eoliedrukinstallatie>
+        <ID>P</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukinstallatie>
+        <ID>Q</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukleiding>
+        <ID>R</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Eoliedrukleiding>
+        <ID>S</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Gafsluiter>
+        <ID>T</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gafsluiter>
+        <ID>U</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gaftakzadel>
+        <ID>V</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <Gaftakzadel>
+        <ID>W</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <GappendageOverig>
+        <ID>X</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <GappendageOverig>
+        <ID>Y</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <Gblaasgatzadel>
+        <ID>Z</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Gblaasgatzadel>
+        <ID>AA</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Geindstuk>
+        <ID>AB</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Geindstuk>
+        <ID>AC</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Gisolatiestuk>
+        <ID>AD</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gisolatiestuk>
+        <ID>AE</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gleiding>
+        <ID>AF</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleiding>
+        <ID>AG</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleidingafblaas>
+        <ID>AH</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gleidingafblaas>
+        <ID>AI</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gmeetpunt>
+        <ID>AJ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gmeetpunt>
+        <ID>AK</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gontspanningselement>
+        <ID>AL</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Gontspanningselement>
+        <ID>AM</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Goverdrachtspunt>
+        <ID>AN</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Goverdrachtspunt>
+        <ID>AO</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Govergangsstuk>
+        <ID>AP</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Govergangsstuk>
+        <ID>AQ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Gsifon>
+        <ID>AR</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gsifon>
+        <ID>AS</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gstation>
+        <ID>AT</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <Gstation>
+        <ID>AU</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <GtStuk>
+        <ID>AV</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GtStuk>
+        <ID>AW</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GverticaleBocht>
+        <ID>AX</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <GverticaleBocht>
+        <ID>AY</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <HSkabel>
+        <ID>AZ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSkabel>
+        <ID>BA</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSmof>
+        <ID>BB</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSmof>
+        <ID>BC</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSstation>
+        <ID>BD</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <HSstation>
+        <ID>BE</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <KBanode>
+        <ID>BF</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBanode>
+        <ID>BG</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBdrainage>
+        <ID>BH</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBdrainage>
+        <ID>BI</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBgelijkrichter>
+        <ID>BJ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBgelijkrichter>
+        <ID>BK</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBmeetdraad>
+        <ID>BL</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetdraad>
+        <ID>BM</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetpaal>
+        <ID>BN</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBmeetpaal>
+        <ID>BO</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBobject>
+        <ID>BP</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <KBobject>
+        <ID>BQ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <LSkabel>
+        <ID>BR</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkabel>
+        <ID>BS</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkast>
+        <ID>BT</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSkast>
+        <ID>BU</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSmof>
+        <ID>BV</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSmof>
+        <ID>BW</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSoverdrachtspunt>
+        <ID>BX</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <LSoverdrachtspunt>
+        <ID>BY</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <MSkabel>
+        <ID>BZ</ID>
         <Status>NIEUW</Status>
         <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
         <Geometry></Geometry>
     </MSkabel>
 
     <MSkabel>
-        <ID>C</ID>
+        <ID>CA</ID>
         <Status>NIEUW</Status>
         <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
         <Geometry></Geometry>
     </MSkabel>
+
+    <MSmof>
+        <ID>CB</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSmof>
+        <ID>CC</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSoverdrachtspunt>
+        <ID>CD</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSoverdrachtspunt>
+        <ID>CE</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSstation>
+        <ID>CF</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <MSstation>
+        <ID>CG</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <OVLoverdrachtspunt>
+        <ID>CH</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <OVLoverdrachtspunt>
+        <ID>CI</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <Tbuis>
+        <ID>CJ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <Tbuis>
+        <ID>CK</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <TbuisAppendage>
+        <ID>CL</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <TbuisAppendage>
+        <ID>CM</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <Tkabel>
+        <ID>CN</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tkabel>
+        <ID>CO</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tmof>
+        <ID>CP</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Tmof>
+        <ID>CQ</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Toverdrachtspunt>
+        <ID>CR</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Toverdrachtspunt>
+        <ID>CS</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Tstation>
+        <ID>CT</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
+
+    <Tstation>
+        <ID>CU</ID>
+        <Status>NIEUW</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
 </NLCSnetbeheer>

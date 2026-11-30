@@ -14,7 +14,7 @@ quickly answerable without re-deriving it from source each time.
 # Start here
 
 * [Domain](./domain/index.md) - What NLCS++ is, and the scope/severity model that governs rule enforcement.
-* [Rules](./rules/index.md) - All 37 validation rules (R.1–R.41), grouped by category.
+* [Rules](./rules/index.md) - All 39 validation rules (R.1–R.43), grouped by category.
 
 # Reference
 
