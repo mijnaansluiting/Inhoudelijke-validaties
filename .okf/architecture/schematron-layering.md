@@ -6,7 +6,7 @@ resource: v12.1/rules/main.sch
 tags: architecture, schematron
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-11-30T09:32:33Z"
 sources:
   - resource: "../../v12.1/rules/main.sch"
     title: "v12.1/rules/main.sch"
@@ -28,7 +28,7 @@ sub-checks that only differ in parameters:
    namespaces (`ma`, `gml`, `xs`, `nlcs`, `nvr`, `math`), a global
    `<properties>` block (`scope`, `rule-number`, `severity`, `object-type`,
    `object-id`, `geometries`, `missing-attributes` — attached to asserts for
-   downstream reporting), one Schematron `<phase>` per rule id (`R.1` … `R.41`, with
+   downstream reporting), one Schematron `<phase>` per rule id (`R.1` … `R.43`, with
    `R.4` and `R.8` each activating two patterns), the 6
    [xsl-function-libraries](./xsl-function-libraries.md) via
    `xsl:include href="../../xsl_functions/…"` (own) or

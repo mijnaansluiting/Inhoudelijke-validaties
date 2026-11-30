@@ -5,7 +5,7 @@ description: Why file-level rules like R.1/R.2/R.35/R.40 always report severity 
 tags: decision, scope
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-11-30T09:32:33Z"
 sources:
   - resource: "https://github.com/mijnaansluiting/Inhoudelijke-validaties/commit/e365bcb213b4cc0e05f4c5efcda50974e9e489ec"
     title: "e365bcb \u2014 R.1 and R.2 always explicitly within scope"
@@ -70,3 +70,8 @@ If a future rule is added with `soort` Bestand, it will automatically be
 `Fout`-severity everywhere via the category check — no scope-table entry is
 needed, and none should be added, since [scope-coverage-tests](../testing/scope-coverage-tests.md)
 tests object-level scope matching, not file-level rules.
+
+The check is on `soort`, not on the rule's context. [R.42](../rules/R.42.md)
+is soort Bestand but asserts per object. It too is always in scope and
+always `Fout`, so it also runs on VERWIJDERD + GEEN objects, which no scope
+covers.

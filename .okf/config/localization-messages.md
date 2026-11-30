@@ -6,7 +6,7 @@ resource: localization/messages.xml
 tags: configuration, localization
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-11-30T09:32:33Z"
 sources:
   - resource: "../../localization/messages.xml"
     title: "messages.xml"
@@ -39,8 +39,9 @@ others are specific to a single rule (e.g.
 |---|---|
 | `no-nlcs-objects-present` | [R.1](../rules/R.1.md) — file has no NLCS objects. |
 | `invalid-status-for-tekening-type` | [R.2](../rules/R.2.md) — Status not allowed for the Tekeningsoort. |
+| `invalid-status-for-bedrijfstoestand` | [R.42](../rules/R.42.md) — Status not allowed for the object's Bedrijfstoestand. |
 | `object-outside-project-area` | [R.3](../rules/R.3.md) — geometry outside the project area. |
-| `line-segment-measurement-incorrect` | [R.4](../rules/R.4.md) (R.4-A) — segment shorter than 10cm or longer than 50m. |
+| `line-segment-measurement-incorrect` | [R.4](../rules/R.4.md) (R.4-A), [R.43](../rules/R.43.md) — segment shorter than 10cm or longer than 50m. |
 | `line-angle-larger-than-45` | [R.4](../rules/R.4.md) (R.4-B) — angle between segments exceeds 45°. |
 | `attribute-not-present` / `attribute-present` | Generic mandatory-attribute presence/absence checks (R.9–R.15, R.40, R.41, etc). |
 | `attributes-not-present` | Plural of `attribute-not-present`, for one assert reporting several missing attributes; chosen by `ma:missing-attributes-message`. |
