@@ -292,6 +292,7 @@
 				- HSmof moet verbonden zijn met HSkabel
 				-->
 			</definitie>
+			<toelichting>Objecten met Status VERWIJDERD worden overgeslagen bij het bepalen van verbindingen, ook als hun geometrie een ander object raakt. Een punt object dat alleen een kabel met Status VERWIJDERD raakt, is dus niet verbonden.</toelichting>
 			<validatieObjecten> <!-- Deze regel geldt voor alle NLCS Objecten met een punt geometrie van Elec -->
 				<validatieObject><naam>Eaardmof</naam></validatieObject>
 				<validatieObject><naam>LSmof</naam></validatieObject>
@@ -318,6 +319,7 @@
 				- HSkabel: HSmof, HSstation en MSstation
 				-->
 			</definitie>
+			<toelichting>Objecten met Status VERWIJDERD worden overgeslagen als eindpunt, ook als hun geometrie de kabel raakt. Een kabel die eindigt op een object met Status VERWIJDERD heeft daar dus geen geldig eindpunt.</toelichting>
 			<validatieObjecten> <!-- Deze regel geldt voor alle Kabel Objecten -->
 				<validatieObject><naam>Eaarddraad</naam></validatieObject>
 				<validatieObject><naam>LSkabel</naam></validatieObject>
@@ -337,6 +339,7 @@
 					- MSKabel via MSmof met andere MSkabel
 					<!-- - HSKabel via HSmof met andere HSkabel-->
 			</definitie>
+			<toelichting>Moffen en kabels met Status VERWIJDERD worden overgeslagen bij het bepalen welke kabels met elkaar verbonden zijn, ook als hun geometrie een ander object raakt.</toelichting>
 			<validatieObjecten> <!-- Deze regel geldt voor alle Kabel Objecten -->
 				<validatieObject><naam>LSkabel</naam></validatieObject>
 				<validatieObject><naam>MSkabel</naam></validatieObject>
@@ -361,7 +364,7 @@
 					- COMBI LS OV: Spanningsniveau mag verschillen
 				Een LSkabel die verbonden is met een LSmof met Functie AFTAK EINDMOF moet Subnettype DISTRIBUTIE hebben.
 			</definitie>
-			<toelichting>De vergelijking wordt per mof gedaan. Een kabel met aan de ene kant een AANSLUIT AFTAK en aan de andere kant een VERBINDING wordt dus volledig vergeleken met de kabel achter de VERBINDING.</toelichting>
+			<toelichting>De vergelijking wordt per mof gedaan. Een kabel met aan de ene kant een AANSLUIT AFTAK en aan de andere kant een VERBINDING wordt dus volledig vergeleken met de kabel achter de VERBINDING. Moffen en kabels met Status VERWIJDERD worden overgeslagen bij het bepalen welke kabels met elkaar verbonden zijn, ook als hun geometrie een ander object raakt.</toelichting>
 			<validatieObjecten> <!-- Deze regel geldt voor alle Kabel Objecten -->
 				<validatieObject><naam>LSkabel</naam></validatieObject>
 				<validatieObject><naam>MSkabel</naam></validatieObject>
@@ -401,6 +404,7 @@
 
 				Bij een LSmof met Functie AANSLUIT AFTAK of COMBI LS OV mag de Fase van de verbonden kabels verschillen. Alleen de toegestane Fasen (L1, L2, L3 of 3 Fasen) worden dan gecontroleerd.
 			</definitie>
+			<toelichting>Kabels met Status VERWIJDERD worden overgeslagen, ook als hun geometrie de mof raakt: ze tellen niet mee als verbonden kabel en hun Fase wordt niet vergeleken.</toelichting>
 			<validatieObjecten>
 				<validatieObject><naam>LSmof</naam></validatieObject>
 				<validatieObject><naam>MSmof</naam></validatieObject>
@@ -421,6 +425,7 @@
 				- 3FASE 3x1FASE: 4 kabels
 				N.B. Een Eaardmof heeft geen functie, deze dient verbonden te zijn met minstens 1 Eaarddraad.
 			</definitie>
+			<toelichting>Kabels en Eaarddraden met Status VERWIJDERD worden overgeslagen, ook als hun geometrie de mof raakt: ze tellen niet mee voor het aantal verbonden kabels.</toelichting>
 			<validatieObjecten>
 				<validatieObject><naam>Eaardmof</naam></validatieObject>
 				<validatieObject><naam>LSmof</naam></validatieObject>
@@ -613,6 +618,7 @@
 			<definitie>
 				De verbonden MS/LSkabel objecten aan een MS/LSmof moeten dezelfde waarde hebben voor het kenmerk Verbindingnummer.
 			</definitie>
+			<toelichting>Kabels met Status VERWIJDERD worden overgeslagen, ook als hun geometrie de mof raakt: hun Verbindingnummer wordt niet vergeleken.</toelichting>
 			<validatieObjecten>
 				<validatieObject><naam>LSmof</naam></validatieObject>
 				<validatieObject><naam>MSmof</naam></validatieObject>
