@@ -237,10 +237,10 @@
   </message>
   <message id="cable-amount-incorrect">
     <message-text xml:lang="en">
-      An incorrect amount of cables is connected to this joint. {1} are required, but found {2}.
+      An incorrect amount of cables is connected to this joint with function {1}. {2} are required, but found {3}.
     </message-text>
     <message-text xml:lang="nl">
-      Er is een incorrect aantal kabels verbonden met deze mof. {1} zijn nodig, maar {2} zijn verbonden.
+      Er is een incorrect aantal kabels verbonden met deze mof met functie {1}. {2} zijn nodig, maar {3} zijn verbonden.
     </message-text>
   </message>
   <message id="cable-amount-unknown">
