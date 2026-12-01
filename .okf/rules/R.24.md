@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.24 — Fase MS Kabel
 description: Checks that a cable's FaseAanduiding value is consistent with its Uitvoering value.
-resource: validation_schemas/patterns/v12/R.24.sch
+resource: v12.1/rules/patterns/R.24.sch
 tags: inhoud-waarde
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/inhoud_waarde/fase_ms_kabel.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/inhoud_waarde/fase_ms_kabel.sch"
     title: "fase_ms_kabel.sch"
 ---
 
@@ -33,4 +33,4 @@ A cable's declared Fase (phase) must match how the cable is actually constructed
 - The assertion checks that Uitvoering starts with the expected prefix.
 - If Uitvoering equals "KEUZE ONTBREEKT IN LIJST" (no choice made in the list), OmschrijvingUitvoering is compared against the expected prefix instead.
 
-Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model) for the full scope×severity matrix.
+Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model.md) for the full scope×severity matrix.

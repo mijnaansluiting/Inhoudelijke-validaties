@@ -71,6 +71,14 @@
       Het kenmerk {1} is niet aanwezig.
     </message-text>
   </message>
+  <message id="attributes-not-present">
+    <message-text xml:lang="en">
+      The attributes {1} are not present.
+    </message-text>
+    <message-text xml:lang="nl">
+      De kenmerken {1} zijn niet aanwezig.
+    </message-text>
+  </message>
   <message id="attribute-present">
     <message-text xml:lang="en">
       The attribute {1} is present, but it is not allowed.
@@ -130,6 +138,16 @@
     <message-text xml:lang="nl">
       Een of meerdere verbonden kabels hebben niet dezelfde waarde voor attribuut {1}.
       Verwacht: {2}
+      Gevonden: {3}
+    </message-text>
+  </message>
+  <message id="cable-at-mof-functie-has-wrong-subnettype">
+    <message-text xml:lang="en">
+      A cable connected to a joint with Functie {1} must have Subnettype {2}.
+      Found: {3}
+    </message-text>
+    <message-text xml:lang="nl">
+      Een kabel die verbonden is met een mof met Functie {1} moet Subnettype {2} hebben.
       Gevonden: {3}
     </message-text>
   </message>
@@ -219,10 +237,10 @@
   </message>
   <message id="cable-amount-incorrect">
     <message-text xml:lang="en">
-      An incorrect amount of cables is connected to this joint. {1} are required, but found {2}.
+      An incorrect amount of cables is connected to this joint with function {1}. {2} are required, but found {3}.
     </message-text>
     <message-text xml:lang="nl">
-      Er is een incorrect aantal kabels verbonden met deze mof. {1} zijn nodig, maar {2} zijn verbonden.
+      Er is een incorrect aantal kabels verbonden met deze mof met functie {1}. {2} zijn nodig, maar {3} zijn verbonden.
     </message-text>
   </message>
   <message id="cable-amount-unknown">
@@ -231,6 +249,14 @@
     </message-text>
     <message-text xml:lang="nl">
       Het aantal verplichte verbindingen voor een mof met functie {1} kan niet worden vastgesteld.
+    </message-text>
+  </message>
+  <message id="eaardmof-not-connected-to-eaarddraad">
+    <message-text xml:lang="en">
+      An earthing joint must be connected to at least 1 earthing wire.
+    </message-text>
+    <message-text xml:lang="nl">
+      Een aardmof moet verbonden zijn met minstens 1 aarddraad.
     </message-text>
   </message>
   <message id="phases-are-incorrect">
@@ -243,28 +269,20 @@
       Maar de volgende zijn gevonden: {2}
     </message-text>
   </message>
-  <message id="existing-cable-not-connected-to-new-cable">
-    <message-text xml:lang="nl">
-      Een aftakmof op een bestaande kabel moet verbonden zijn aan een nieuwe kabel.
-    </message-text>
-    <message-text xml:lang="en">
-      A branch joint on an existing cable needs to be connected to a new cable.
-    </message-text>
-  </message>
   <message id="verplaatsing-has-no-original">
     <message-text xml:lang="nl">
-      Verplaatsing incorrect vastgelegd voor Tekeningtype {1}. Er moet een andere {2} zijn met Status BESTAAND en beide objecten moeten hetzelfde GisId hebben.
+      Verplaatsing incorrect vastgelegd voor Tekeningtype {1}. Er moet een andere {2} zijn met Status BESTAAND en beide objecten moeten hetzelfde GisId en AssetId hebben.
     </message-text>
     <message-text xml:lang="en">
-      Movement was registered incorrectly for Tekeningtype {1}. There should be another {2} with Status BESTAAND and both objects must share the same GisId.
+      Movement was registered incorrectly for Tekeningtype {1}. There should be another {2} with Status BESTAAND and both objects must share the same GisId and AssetId.
     </message-text>
   </message>
   <message id="verplaatsing-has-original">
     <message-text xml:lang="nl">
-      Verplaatsing incorrect vastgelegd voor Tekeningtype {1}. Er mag geen andere {2} zijn met hetzelfde GisId.
+      Verplaatsing incorrect vastgelegd voor Tekeningtype {1}. Er mag geen andere {2} zijn met hetzelfde GisId en AssetId.
     </message-text>
     <message-text xml:lang="en">
-      Movement was registered incorrectly for Tekeningtype {1}. There should not be another {2} with the same GisId.
+      Movement was registered incorrectly for Tekeningtype {1}. There should not be another {2} with the same GisId and AssetId.
     </message-text>
   </message>
   <message id="connected-cables-have-different-verbindingnummer">
@@ -309,6 +327,22 @@
     </message-text>
     <message-text xml:lang="en">
       {1} related assets are located more than {2} meter from the protection pipe.
+    </message-text>
+  </message>
+  <message id="invalid-status-for-bedrijfstoestand">
+    <message-text xml:lang="en">
+      A NLCS++ object with Bedrijfstoestand {1} may only have Status {2}, but found {3}.
+    </message-text>
+    <message-text xml:lang="nl">
+      Een NLCS++ object met Bedrijfstoestand {1} mag enkel Status {2} hebben, maar kwam {3} tegen.
+    </message-text>
+  </message>
+  <message id="object-inhoud-verwijderd">
+    <message-text xml:lang="en">
+      An object with status VERWIJDERD may not have a relation to a mantelbuis. ID of object with status VERWIJDERD: {1}
+    </message-text>
+    <message-text xml:lang="nl">
+      Een object met status VERWIJDERD mag geen relatie hebben met een mantelbuis. Verwijderd object ID: {1}
     </message-text>
   </message>
 </messages>

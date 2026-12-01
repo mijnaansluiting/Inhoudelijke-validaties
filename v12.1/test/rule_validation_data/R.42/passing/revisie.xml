@@ -1,0 +1,1044 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NLCSnetbeheer VersieNummer="12.1" xmlns:keuzelijst="NLCSnetbeheer"
+               xmlns:gml="http://www.opengis.net/gml/3.2"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="NS_NLCSnetbeheer https://schemas.mijnaansluiting.nl/V12.1/NLCS_NetbeheerEnexisV12.1Import_Keuzelijst.xsd"
+               xmlns="NS_NLCSnetbeheer">
+    <AprojectReferentie>
+        <ID>A</ID>
+        <Projectnummer>1</Projectnummer>
+        <Netbeheerder>Enexis</Netbeheerder>
+        <NaamAannemer></NaamAannemer>
+        <Tekeningtype>BESTAANDE SITUATIE</Tekeningtype>
+        <Geometry></Geometry>
+    </AprojectReferentie>
+
+    <Aaanlegtechniek>
+        <ID>B</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <Aaanlegtechniek>
+        <ID>C</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <Aaanlegtechniek>
+        <ID>D</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <AbeschermingVlak>
+        <ID>E</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <AbeschermingVlak>
+        <ID>F</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <AbeschermingVlak>
+        <ID>G</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <Akunstwerk>
+        <ID>H</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Akunstwerk>
+        <ID>I</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Akunstwerk>
+        <ID>J</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Amantelbuis>
+        <ID>K</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Amantelbuis>
+        <ID>L</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Amantelbuis>
+        <ID>M</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Eaarddraad>
+        <ID>N</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaarddraad>
+        <ID>O</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaarddraad>
+        <ID>P</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaardmof>
+        <ID>Q</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardmof>
+        <ID>R</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardmof>
+        <ID>S</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardpen>
+        <ID>T</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eaardpen>
+        <ID>U</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eaardpen>
+        <ID>V</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eoliedrukinstallatie>
+        <ID>W</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukinstallatie>
+        <ID>X</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukinstallatie>
+        <ID>Y</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukleiding>
+        <ID>Z</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Eoliedrukleiding>
+        <ID>AA</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Eoliedrukleiding>
+        <ID>AB</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Gafsluiter>
+        <ID>AC</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gafsluiter>
+        <ID>AD</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gafsluiter>
+        <ID>AE</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gaftakzadel>
+        <ID>AF</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <Gaftakzadel>
+        <ID>AG</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <Gaftakzadel>
+        <ID>AH</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <GappendageOverig>
+        <ID>AI</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <GappendageOverig>
+        <ID>AJ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <GappendageOverig>
+        <ID>AK</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <Gblaasgatzadel>
+        <ID>AL</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Gblaasgatzadel>
+        <ID>AM</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Gblaasgatzadel>
+        <ID>AN</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Geindstuk>
+        <ID>AO</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Geindstuk>
+        <ID>AP</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Geindstuk>
+        <ID>AQ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Gisolatiestuk>
+        <ID>AR</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gisolatiestuk>
+        <ID>AS</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gisolatiestuk>
+        <ID>AT</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gleiding>
+        <ID>AU</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleiding>
+        <ID>AV</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleiding>
+        <ID>AW</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleidingafblaas>
+        <ID>AX</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gleidingafblaas>
+        <ID>AY</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gleidingafblaas>
+        <ID>AZ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gmeetpunt>
+        <ID>BA</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gmeetpunt>
+        <ID>BB</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gmeetpunt>
+        <ID>BC</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gontspanningselement>
+        <ID>BD</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Gontspanningselement>
+        <ID>BE</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Gontspanningselement>
+        <ID>BF</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Goverdrachtspunt>
+        <ID>BG</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Goverdrachtspunt>
+        <ID>BH</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Goverdrachtspunt>
+        <ID>BI</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Govergangsstuk>
+        <ID>BJ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Govergangsstuk>
+        <ID>BK</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Govergangsstuk>
+        <ID>BL</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Gsifon>
+        <ID>BM</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gsifon>
+        <ID>BN</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gsifon>
+        <ID>BO</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gstation>
+        <ID>BP</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <Gstation>
+        <ID>BQ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <Gstation>
+        <ID>BR</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <GtStuk>
+        <ID>BS</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GtStuk>
+        <ID>BT</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GtStuk>
+        <ID>BU</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GverticaleBocht>
+        <ID>BV</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <GverticaleBocht>
+        <ID>BW</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <GverticaleBocht>
+        <ID>BX</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <HSkabel>
+        <ID>BY</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSkabel>
+        <ID>BZ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSkabel>
+        <ID>CA</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSmof>
+        <ID>CB</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSmof>
+        <ID>CC</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSmof>
+        <ID>CD</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSstation>
+        <ID>CE</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <HSstation>
+        <ID>CF</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <HSstation>
+        <ID>CG</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <KBanode>
+        <ID>CH</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBanode>
+        <ID>CI</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBanode>
+        <ID>CJ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBdrainage>
+        <ID>CK</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBdrainage>
+        <ID>CL</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBdrainage>
+        <ID>CM</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBgelijkrichter>
+        <ID>CN</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBgelijkrichter>
+        <ID>CO</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBgelijkrichter>
+        <ID>CP</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBmeetdraad>
+        <ID>CQ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetdraad>
+        <ID>CR</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetdraad>
+        <ID>CS</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetpaal>
+        <ID>CT</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBmeetpaal>
+        <ID>CU</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBmeetpaal>
+        <ID>CV</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBobject>
+        <ID>CW</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <KBobject>
+        <ID>CX</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <KBobject>
+        <ID>CY</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <LSkabel>
+        <ID>CZ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkabel>
+        <ID>DA</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkabel>
+        <ID>DB</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkast>
+        <ID>DC</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSkast>
+        <ID>DD</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSkast>
+        <ID>DE</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSmof>
+        <ID>DF</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSmof>
+        <ID>DG</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSmof>
+        <ID>DH</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSoverdrachtspunt>
+        <ID>DI</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <LSoverdrachtspunt>
+        <ID>DJ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <LSoverdrachtspunt>
+        <ID>DK</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <MSkabel>
+        <ID>DL</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSkabel>
+
+    <MSkabel>
+        <ID>DM</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSkabel>
+
+    <MSkabel>
+        <ID>DN</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSkabel>
+
+    <MSmof>
+        <ID>DO</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSmof>
+        <ID>DP</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSmof>
+        <ID>DQ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSoverdrachtspunt>
+        <ID>DR</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSoverdrachtspunt>
+        <ID>DS</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSoverdrachtspunt>
+        <ID>DT</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSstation>
+        <ID>DU</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <MSstation>
+        <ID>DV</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <MSstation>
+        <ID>DW</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <OVLoverdrachtspunt>
+        <ID>DX</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <OVLoverdrachtspunt>
+        <ID>DY</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <OVLoverdrachtspunt>
+        <ID>DZ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <Tbuis>
+        <ID>EA</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <Tbuis>
+        <ID>EB</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <Tbuis>
+        <ID>EC</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <TbuisAppendage>
+        <ID>ED</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <TbuisAppendage>
+        <ID>EE</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <TbuisAppendage>
+        <ID>EF</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <Tkabel>
+        <ID>EG</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tkabel>
+        <ID>EH</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tkabel>
+        <ID>EI</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tmof>
+        <ID>EJ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Tmof>
+        <ID>EK</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Tmof>
+        <ID>EL</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Toverdrachtspunt>
+        <ID>EM</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Toverdrachtspunt>
+        <ID>EN</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Toverdrachtspunt>
+        <ID>EO</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Tstation>
+        <ID>EP</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>IN BEDRIJF</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
+
+    <Tstation>
+        <ID>EQ</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>RESERVE</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
+
+    <Tstation>
+        <ID>ER</ID>
+        <Status>REVISIE</Status>
+        <Bedrijfstoestand>VERLATEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
+</NLCSnetbeheer>

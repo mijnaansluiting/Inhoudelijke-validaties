@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.3 — Geometrie binnen Projectvlak
 description: Checks that every point, line, and area geometry of every NLCS object in the file interacts with the project area of the AprojectReferentie.
-resource: validation_schemas/patterns/v12/R.3.sch
+resource: v12.1/rules/patterns/R.3.sch
 tags: geometrie
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/geometrie/geometrie_binnen_projectvlak.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/geometrie/geometrie_binnen_projectvlak.sch"
     title: "geometrie_binnen_projectvlak.sch"
 ---
 
@@ -27,4 +27,4 @@ Every NLCS object's geometry must spatially interact with the project area (the 
   - Line objects (MSkabel, Amantelbuis, Akunstwerk, Eaarddraad, Aaanlegtechniek, LSkabel): the object's gml:Curve must interact with the project area (`ma:line-interacts-with-area`).
   - Area objects (MSstation, AbeschermingVlak): the object's gml:Surface must interact with the project area (`ma:area-interacts-with-area`).
 
-Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model) for the exact values.
+Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model.md) for the exact values.

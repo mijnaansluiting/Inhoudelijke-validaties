@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.29 — Verplaatsing goed vastgelegd
 description: Checks that a cable relocation (Bewerking VERPLAATSEN) is recorded as a pair of objects — the original BESTAAND object and a new REVISIE object sharing the same GisId — rather than as a single mutated object.
-resource: validation_schemas/patterns/v12/R.29.sch
+resource: v12.1/rules/patterns/R.29.sch
 tags: consistentie
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/consistentie/verplaatsing_goed_vastgelegd.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/consistentie/verplaatsing_goed_vastgelegd.sch"
     title: "verplaatsing_goed_vastgelegd.sch"
 ---
 
@@ -28,6 +28,6 @@ A relocation ("verplaatsing") of a cable must be recorded as two objects of the 
     - there must exist a second object of the same NLCS type elsewhere in the file with Status=BESTAAND and the same GisId (`verplaatsing-correctly-applied`, message `verplaatsing-incorrectly-applied`).
   - Objects that are not a relocation (`is_verplaatsing` false) are not constrained by either assertion.
 
-This relocation pattern is the explicit exception referenced by [R.5](./R.5), whose GisId/AssetId presence check otherwise excludes REVISIE+VERPLAATSEN objects from its normal "must carry GisId and AssetId" requirement.
+This relocation pattern is the explicit exception referenced by [R.5](./R.5.md), whose GisId/AssetId presence check otherwise excludes REVISIE+VERPLAATSEN objects from its normal "must carry GisId and AssetId" requirement.
 
-Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model) for the exact values.
+Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model.md) for the exact values.

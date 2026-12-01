@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.28 — Mantelbuis Inhoud aanwezig
 description: Checks that a protection pipe (mantelbuis) in use has a registered content and a reserve one does not.
-resource: validation_schemas/patterns/v12/R.28.sch
+resource: v12.1/rules/patterns/R.28.sch
 tags: consistentie
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/consistentie/mantelbuis_inhoud_aanwezig.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/consistentie/mantelbuis_inhoud_aanwezig.sch"
     title: "mantelbuis_inhoud_aanwezig.sch"
 ---
 
@@ -26,4 +26,4 @@ Whether a mantelbuis is expected to have an AmantelbuisInhoud (its recorded cont
 - If Bedrijfstoestand is "RESERVE", no AmantelbuisInhoud referencing the mantelbuis may exist.
 - Both conditions are checked as separate assertions on the same rule context.
 
-Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model) for the full scope×severity matrix.
+Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model.md) for the full scope×severity matrix.

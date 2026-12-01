@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.22 — Kabels zelfde Netvlak
 description: Checks that cables connected to each other through a joint belong to the same network layer (discipline).
-resource: validation_schemas/patterns/v12/R.22.sch
+resource: v12.1/rules/patterns/R.22.sch
 tags: netlogica
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: "2026-12-01T11:47:12Z"
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/netlogica/kabels_zelfde_netvlak.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/netlogica/kabels_zelfde_netvlak.sch"
     title: "kabels_zelfde_netvlak.sch"
 ---
 
@@ -25,7 +25,8 @@ Cables that are physically joined via a mof must belong to the same netvlak (net
 - For an MSkabel, the joints (MSmof) touching its line are found, and then any LSkabel or HSkabel that also touches one of those joints is collected; the assertion fails if any such cross-netvlak cable is found.
 - For an LSkabel, the joints (LSmof) touching its line are found, and then any MSkabel or HSkabel touching one of those joints is collected; the assertion fails if any such cross-netvlak cable is found.
 - In both cases the failure message reports the counts and types of the mismatching connected cables.
+- Moffen and cables with Status VERWIJDERD are ignored, so a cable of another netvlak behind a removed mof, or a removed cable of another netvlak, is not reported; see [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md).
 
-The mof/kabel touch relationship (both the direct touch and the "kabel via a shared mof" second hop) is served by a shared connectivity index rather than a per-rule, per-kabel rescan; see [connectivity-index-and-geometry-caching](../decisions/connectivity-index-and-geometry-caching).
+The mof/kabel touch relationship (both the direct touch and the "kabel via a shared mof" second hop) is served by a shared connectivity index rather than a per-rule, per-kabel rescan; see [connectivity-index-and-geometry-caching](../decisions/connectivity-index-and-geometry-caching.md).
 
-Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model) for the full scope×severity matrix.
+Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model.md) for the full scope×severity matrix.

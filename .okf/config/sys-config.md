@@ -5,43 +5,46 @@ description: Version-scoped thresholds, allowed-value lists, and exceptions cons
 resource: configuration/sys_config.xml
 tags: configuration
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: "2026-12-01T09:26:57Z"
 sources:
   - resource: "../../configuration/sys_config.xml"
     title: "sys_config.xml"
-  - resource: "../../validation_schemas/xsl_functions/config_functions.xsl"
+  - resource: "../../v12.1/xsl_functions/config_functions.xsl"
     title: "config_functions.xsl"
 ---
 
 # Overview
 
-`configuration/sys_config.xml` holds tunable values for rule logic, scoped
-under a `<v12>` element matching the current NLCS++ version. Values are read
-at validation time by functions in
-`validation_schemas/xsl_functions/config_functions.xsl`, so a rule's actual
-behavior can be adjusted without touching Schematron pattern code.
+`configuration/sys_config.xml` holds tunable values for rule logic, with
+one full `<version id="v12.1">` block per NLCS++ version (no
+defaults or inheritance between blocks; see
+[multiversion-model](../decisions/multiversion-model.md)). Values are read at
+validation time by functions in
+`<version>/xsl_functions/config_functions.xsl`, which select the
+block whose `id` equals `$active_version` (declared by each version's
+`main.sch`) and raise an error if there is none. A rule's actual behavior
+can be adjusted without touching Schematron pattern code.
+`scripts/check_active_version.sh` fails CI when a registered version has no
+block.
 
 # Schema
 
-| Field | Value (v12) | Used by |
+| Field | Value (v12.1) | Used by |
 |---|---|---|
 | `DecimalPrecision` | `3` | Numeric rounding precision used across geometric/numeric comparisons. |
-| `MofFuncties/Aftak` | `AFTAK SPLITSEND` | [R.26](../rules/R.26) — maps joint Functie values to the "Aftak" category. |
-| `MofFuncties/Eind` | `EINDMOF`, `EINDDOP`, `LOODKOP`, `EIND GEAARD` | [R.26](../rules/R.26) — "Eind" category. |
-| `MofFuncties/Verbinding` | `VERBINDING`, `ZEGELWIJZIGING`, `MANTELREPARATIE` | [R.26](../rules/R.26) — "Verbinding" category. |
-| `MofFuncties/Faseovergang` | `3FASE 3x1FASE` | [R.26](../rules/R.26) — "Faseovergang" category. |
-| `ToegestaandeInmeetwijzen/Inmeetwijze` | `GPS`, `Tachymeter` | [R.37](../rules/R.37) — allowed survey-method values. |
-| `GisIdAssetsIdExceptions/NoGisIdRequired` | `AmantelbuisInhoud` | [R.5](../rules/R.5) — object types exempt from the GisId requirement. |
-| `MantelbuisInhoudMaxAfstand` | `1` (meter) | [R.36](../rules/R.36) — max allowed distance between a protection pipe and its content. |
+| `MofFunctieVereisteVerbindingen/Functie[@naam]` | 13 joint Functie values, each with its required number of cables (1 to 4), e.g. `<Functie naam="AFTAK SPLITSEND">3</Functie>` | [R.26](../rules/R.26.md) — read by `ma:required-connections-for-mof-functie`; one list for LSmof and MSmof. |
+| `ToegestaandeInmeetwijzen/Inmeetwijze` | `GPS`, `Tachymeter` | [R.37](../rules/R.37.md) — allowed survey-method values. |
+| `GisIdAssetsIdExceptions/NoGisIdRequired` | `AmantelbuisInhoud` | [R.5](../rules/R.5.md) — object types exempt from the GisId requirement. |
+| `MantelbuisInhoudMaxAfstand` | `1` (meter) | [R.36](../rules/R.36.md) — max allowed distance between a protection pipe and its content. |
 
 `GisIdAssetsIdExceptions` also has a commented-out `NoAssetIdRequired` slot,
 reserved for future AssetId exceptions but currently unused.
 
 # Related
 
-[user-config.md](./user-config) holds the separate `Language`
-setting consumed by [localization-messages](./localization-messages).
+[user-config.md](./user-config.md) holds the separate `Language`
+setting consumed by [localization-messages](./localization-messages.md).
 The `DecimalPrecision`/rounding behavior here is closely related to the
 geometric precision issues discussed in
-[distance-precision-rounding](../decisions/distance-precision-rounding).
+[distance-precision-rounding](../decisions/distance-precision-rounding.md).

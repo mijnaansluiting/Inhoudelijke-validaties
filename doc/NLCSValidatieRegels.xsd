@@ -29,63 +29,63 @@
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="Document"/>
 			<xs:enumeration value="AlleObjecten"/>
-			<xs:enumeration value="AprojectReferentie"/>
-			<xs:enumeration value="LSkast"/>
-			<xs:enumeration value="LSmof"/>
-			<xs:enumeration value="LSkabel"/>
-			<xs:enumeration value="LSoverdrachtspunt"/>
-			<xs:enumeration value="OVLoverdrachtspunt"/>
-			<xs:enumeration value="MSstation"/>
-			<xs:enumeration value="MSoverdrachtspunt"/>
-			<xs:enumeration value="MSkabel"/>
-			<xs:enumeration value="MSmof"/>
+			<xs:enumeration value="Aaanlegtechniek"/>
+			<xs:enumeration value="AbeschermingVlak"/>
+			<xs:enumeration value="AbestandBijlage"/>
+			<xs:enumeration value="AinUittredepunt"/>
+			<xs:enumeration value="Akunstwerk"/>
+			<xs:enumeration value="Amaaiveldhoogte"/>
 			<xs:enumeration value="Amantelbuis"/>
 			<xs:enumeration value="AmantelbuisInhoud"/>
-			<xs:enumeration value="Eaardmof"/>
+			<xs:enumeration value="Amarkeringsobject"/>
+			<xs:enumeration value="Aopmerking"/>
+			<xs:enumeration value="AprojectReferentie"/>
+			<xs:enumeration value="Averplaatsing"/>
 			<xs:enumeration value="Eaarddraad"/>
+			<xs:enumeration value="Eaardmof"/>
 			<xs:enumeration value="Eaardpen"/>
+			<xs:enumeration value="Eoliedrukinstallatie"/>
+			<xs:enumeration value="Eoliedrukleiding"/>
+			<xs:enumeration value="Gafsluiter"/>
+			<xs:enumeration value="Gaftakzadel"/>
+			<xs:enumeration value="GappendageOverig"/>
+			<xs:enumeration value="Gblaasgatzadel"/>
+			<xs:enumeration value="Geindstuk"/>
+			<xs:enumeration value="Gisolatiestuk"/>
+			<xs:enumeration value="Gleiding"/>
+			<xs:enumeration value="Gleidingafblaas"/>
+			<xs:enumeration value="Gmeetpunt"/>
+			<xs:enumeration value="Gontspanningselement"/>
+			<xs:enumeration value="Goverdrachtspunt"/>
+			<xs:enumeration value="Govergangsstuk"/>
+			<xs:enumeration value="Gsifon"/>
+			<xs:enumeration value="Gstation"/>
+			<xs:enumeration value="GtStuk"/>
+			<xs:enumeration value="GverticaleBocht"/>
 			<xs:enumeration value="HSkabel"/>
 			<xs:enumeration value="HSmof"/>
 			<xs:enumeration value="HSstation"/>
-			<xs:enumeration value="Eoliedrukinstallatie"/>
-			<xs:enumeration value="Eoliedrukleiding"/>
-			<xs:enumeration value="Apmerking]"/>
-			<xs:enumeration value="Amaaiveldhoogte"/>
-			<xs:enumeration value="Abestand_bijlage"/>
-			<xs:enumeration value="Akunstwerk"/>
-			<xs:enumeration value="Aaanlegtechniek"/>
-			<xs:enumeration value="AbeschermingVlak"/>
-			<xs:enumeration value="Amarkeringsobject"/>
-			<xs:enumeration value="AinUittredepunt"/>
-			<xs:enumeration value="AbeschermingVlak"/>
-			<xs:enumeration value="Gstation"/>
-			<xs:enumeration value="Gleiding"/>
-			<xs:enumeration value="Gafsluiter"/>
-			<xs:enumeration value="GTstuk"/>
-			<xs:enumeration value="Goverdrachtspunt"/>
-			<xs:enumeration value="Gaftakzadel"/>
-			<xs:enumeration value="Geindstuk"/>
-			<xs:enumeration value="GappendageOverig"/>
-			<xs:enumeration value="Gisolatiestuk"/>
-			<xs:enumeration value="Govergangstuk"/>
-			<xs:enumeration value="Gmeetpunt"/>
-			<xs:enumeration value="Gleidingafblaas"/>
-			<xs:enumeration value="Gsifon"/>
-			<xs:enumeration value="GvertikaleBocht"/>
-			<xs:enumeration value="Gontspanningselement"/>
-			<xs:enumeration value="Gblaasgatzadel"/>
-			<xs:enumeration value="KBgelijkrichter"/>
-			<xs:enumeration value="KBmeetpaal"/>
-			<xs:enumeration value="KBmeetdraad"/>
 			<xs:enumeration value="KBanode"/>
 			<xs:enumeration value="KBdrainage"/>
+			<xs:enumeration value="KBgelijkrichter"/>
+			<xs:enumeration value="KBmeetdraad"/>
+			<xs:enumeration value="KBmeetpaal"/>
 			<xs:enumeration value="KBobject"/>
-			<xs:enumeration value="Tstation"/>
+			<xs:enumeration value="LSkabel"/>
+			<xs:enumeration value="LSkast"/>
+			<xs:enumeration value="LSmof"/>
+			<xs:enumeration value="LSoverdrachtspunt"/>
+			<xs:enumeration value="MSkabel"/>
+			<xs:enumeration value="MSmof"/>
+			<xs:enumeration value="MSoverdrachtspunt"/>
+			<xs:enumeration value="MSstation"/>
+			<xs:enumeration value="OVLoverdrachtspunt"/>
 			<xs:enumeration value="Tbuis"/>
+			<xs:enumeration value="TbuisAppendage"/>
 			<xs:enumeration value="Tkabel"/>
 			<xs:enumeration value="Tmof"/>
 			<xs:enumeration value="Toverdrachtspunt"/>
-
+			<xs:enumeration value="Tstation"/>
 		</xs:restriction>
 	</xs:simpleType>
 	<xs:simpleType name="ObjectSoortType">
@@ -98,6 +98,14 @@
 			<xs:enumeration value="Telecom"/>
 			<xs:enumeration value="Gas"/>
 			<xs:enumeration value="KB"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="XsdVersieType">
+		<xs:annotation>
+			<xs:documentation>Versie van het NLCS++ XSD, bijvoorbeeld v12 of v12.1</xs:documentation>
+		</xs:annotation>
+		<xs:restriction base="xs:string">
+			<xs:pattern value="v[0-9]+(\.[0-9]+)*"/>
 		</xs:restriction>
 	</xs:simpleType>
 	<xs:complexType name="ValidatieObjectType">
@@ -179,6 +187,11 @@
 				</xs:annotation>
 			</xs:element>
 			<xs:element name="validatieObjecten" type="ValidatieObjectVerzamelingType" minOccurs="1" maxOccurs="1" />
+			<xs:element name="laatstGewijzigd"   type="XsdVersieType" minOccurs="1" maxOccurs="1">
+				<xs:annotation>
+					<xs:documentation>De versie van het NLCS++ XSD waarin deze validatieregel voor het laatst gewijzigd is</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 		</xs:sequence>
 		<xs:attribute name="nummer" type="xs:ID" use="required"/>
 		<xs:attribute name="naam" type="xs:string" use="required"/>

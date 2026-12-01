@@ -9,9 +9,17 @@
 			Convert a string to a 'human-string'
 		 -->
 		<xsl:param name="a-string"/>
-		<xsl:value-of select="concat(translate(substring(local-name(),1,1), $lowercase, $uppercase),
-  						      		 substring(local-name(), 2),
-          							 substring(' ', 1 div not(position()=last())))"/>
+		<xsl:choose>
+			<xsl:when test="local-name() = 'laatstGewijzigd'">
+				<xsl:value-of select="concat('Laatst gewijzigd',
+											 substring(' ', 1 div not(position()=last())))"/>
+			</xsl:when>
+			<xsl:otherwise>
+				<xsl:value-of select="concat(translate(substring(local-name(),1,1), $lowercase, $uppercase),
+  						      				 substring(local-name(), 2),
+          									 substring(' ', 1 div not(position()=last())))"/>
+			</xsl:otherwise>
+		</xsl:choose>
 	</xsl:template>
 
 	<xsl:template name="convert-newlines">
@@ -103,12 +111,13 @@
 			The actual body of the documentation
 		-->
 		<html>
+			<xsl:variable name="version" select="replace(base-uri(/), '.*/(v[^/]+)/doc/[^/]+$', '$1')"/>
 			<head>
-				<title>NLCS++ Inhoudelijke Validaties - Documentatie</title>
-				<link rel="stylesheet" href="NLCSValidatieRegels.css" />
+				<title>NLCS++ <xsl:value-of select="$version"/> Inhoudelijke Validaties - Documentatie</title>
+				<link rel="stylesheet" href="../../doc/NLCSValidatieRegels.css" />
 			</head>
 			<body>
-				<h1>NLCS++ Inhoudelijke validaties - Documentatie</h1>
+				<h1>NLCS++ <xsl:value-of select="$version"/> Inhoudelijke validaties - Documentatie</h1>
 
 				<h2>Index</h2>
 

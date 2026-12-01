@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.27 — Mantelbuis past in mantelbuis
 description: Checks that a protection pipe (mantelbuis) nested inside one or more other protection pipes has a smaller diameter than each of them.
-resource: validation_schemas/patterns/v12/R.27.sch
+resource: v12.1/rules/patterns/R.27.sch
 tags: inhoud-waarde
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/inhoud_waarde/mantelbuis_past_in_mantelbuis.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/inhoud_waarde/mantelbuis_past_in_mantelbuis.sch"
     title: "mantelbuis_past_in_mantelbuis.sch"
 ---
 
@@ -26,6 +26,6 @@ A mantelbuis can be laid inside one or more other, larger mantelbuizen, as recor
 - The assertion requires that the inner pipe's Diameter is strictly smaller than the Diameter of every one of those outer pipes.
 - Diameter is a Text-typed attribute in the data model, so the abstract pattern coerces it to `number()` before comparing; outer pipes whose Diameter is "KEUZE ONTBREEKT IN LIJST" (no choice made) are excluded from the comparison, and the check is skipped entirely if the inner pipe's own Diameter is "KEUZE ONTBREEKT IN LIJST". Note: an earlier version of this pattern had a bug around this numeric coercion (missing xs:decimal/xs:integer conversion), later fixed.
 
-See [R.30](./R.30), which also concerns mantelbuis/inhoud nesting relationships.
+See [R.30](./R.30.md), which also concerns mantelbuis/inhoud nesting relationships.
 
-Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model) for the full scope×severity matrix.
+Severity for this rule varies by scope; see [/domain/scope-severity-model.md](../domain/scope-severity-model.md) for the full scope×severity matrix.

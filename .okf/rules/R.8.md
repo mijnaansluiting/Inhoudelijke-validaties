@@ -2,17 +2,17 @@
 type: Validation Rule
 title: R.8 — Verplichte kenmerken Kabels
 description: Checks that every cable has values for a core set of mandatory attributes, with three additional mandatory attributes for LSkabel.
-resource: validation_schemas/patterns/v12/R.8_A.sch
+resource: v12.1/rules/patterns/R.8_A.sch
 tags: verplichte-waarde
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/verplichte_waarde/verplichte_kenmerken_kabels.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/verplichte_waarde/verplichte_kenmerken_kabels.sch"
     title: "verplichte_kenmerken_kabels.sch (R.8-A)"
-  - resource: "../../validation_schemas/abstract_patterns/v12/verplichte_waarde/verplichte_kenmerken_kabels-ls_extra.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/verplichte_waarde/verplichte_kenmerken_kabels-ls_extra.sch"
     title: "verplichte_kenmerken_kabels-ls_extra.sch (R.8-B)"
 ---
 
@@ -28,4 +28,4 @@ Every cable object must carry a baseline set of descriptive attributes (executio
   - **R.8-A** (general, HSkabel/LSkabel/MSkabel): `nlcs:Uitvoering`, `nlcs:Kabelopbouw`, `nlcs:Fabrikant`, `nlcs:Verbindingnummer`, `nlcs:Spanningsniveau`, and `nlcs:FaseAanduiding` must all be present and non-empty. In addition, if `nlcs:Uitvoering` equals `KEUZE ONTBREEKT IN LIJST`, then `nlcs:OmschrijvingUitvoering` must also be present and non-empty.
   - **R.8-B** (LSkabel only): `nlcs:Aardingsysteem`, `nlcs:Bovengronds`, and `nlcs:Functie` must all be present and non-empty, in addition to the R.8-A attributes.
 
-Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model) for the exact values.
+Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model.md) for the exact values.

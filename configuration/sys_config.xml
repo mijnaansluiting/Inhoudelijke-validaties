@@ -1,25 +1,21 @@
 <config>
-    <v12>
+    <version id="v12.1">
         <DecimalPrecision>3</DecimalPrecision>
-        <MofFuncties>
-            <Aftak>
-                <Functie>AFTAK SPLITSEND</Functie>
-            </Aftak>
-            <Eind>
-                <Functie>EINDMOF</Functie>
-                <Functie>EINDDOP</Functie>
-                <Functie>LOODKOP</Functie>
-                <Functie>EIND GEAARD</Functie>
-            </Eind>
-            <Verbinding>
-                <Functie>VERBINDING</Functie>
-                <Functie>ZEGELWIJZIGING</Functie>
-                <Functie>MANTELREPARATIE</Functie>
-            </Verbinding>
-            <Faseovergang>
-                <Functie>3FASE 3x1FASE</Functie>
-            </Faseovergang>
-        </MofFuncties>
+        <MofFunctieVereisteVerbindingen>
+            <Functie naam="AANSLUIT AFTAK">2</Functie>
+            <Functie naam="AFTAK EINDMOF">1</Functie>
+            <Functie naam="AFTAK NIET SPLITSEND">2</Functie>
+            <Functie naam="AFTAK SPLITSEND">3</Functie>
+            <Functie naam="EINDMOF">1</Functie>
+            <Functie naam="EINDDOP">1</Functie>
+            <Functie naam="LOODKOP">1</Functie>
+            <Functie naam="EIND GEAARD">1</Functie>
+            <Functie naam="VERBINDING">2</Functie>
+            <Functie naam="ZEGELWIJZIGING">2</Functie>
+            <Functie naam="MANTELREPARATIE">2</Functie>
+            <Functie naam="3FASE 3x1FASE">4</Functie>
+            <Functie naam="COMBI LS OV">3</Functie>
+        </MofFunctieVereisteVerbindingen>
         <ToegestaandeInmeetwijzen>
             <Inmeetwijze>GPS</Inmeetwijze>
             <Inmeetwijze>Tachymeter</Inmeetwijze>
@@ -29,5 +25,5 @@
             <!-- <NoAssetIdRequired>SomeObjectName</NoAssetIdRequired> -->
         </GisIdAssetsIdExceptions>
         <MantelbuisInhoudMaxAfstand>1</MantelbuisInhoudMaxAfstand>
-    </v12>
+    </version>
 </config>

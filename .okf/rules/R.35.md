@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.35 — Aanwezigheid maaiveldhoogte
 description: Checks that a revision drawing file (Tekeningtype DEELREVISIE or EINDREVISIE) contains at least one Amaaiveldhoogte (ground level) object.
-resource: validation_schemas/patterns/v12/R.35.sch
+resource: v12.1/rules/patterns/R.35.sch
 tags: bestand
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/bestand/aanwezigheid_maaiveldhoogte.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/bestand/aanwezigheid_maaiveldhoogte.sch"
     title: "aanwezigheid_maaiveldhoogte.sch"
 ---
 
@@ -27,4 +27,4 @@ A revision drawing must include at least one ground-level measurement. This rule
   - `revisie-has-maaiveldhoogte`: if `is_revisie`, the count of Amaaiveldhoogte children must be greater than 0 (message `revisie-no-maaiveldhoogte-present`); otherwise the assertion passes vacuously.
   - Note this assertion's `properties` list is `rule-number severity` only (no `scope`/`object-type`/`object-id`), consistent with it being a file-level rather than object-level check.
 
-Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model) for the exact values.
+Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model.md) for the exact values.

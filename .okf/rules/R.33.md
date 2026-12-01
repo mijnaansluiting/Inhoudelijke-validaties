@@ -2,15 +2,15 @@
 type: Validation Rule
 title: R.33 — Aanwezigheid bestand bijlage aanlegtechniek
 description: Checks that every Aaanlegtechniek with SoortAanlegTechniek "GESTUURDE TECHNIEK" has a linked AbestandBijlage attachment of SoortBestand "Gestuurde boring".
-resource: validation_schemas/patterns/v12/R.33.sch
+resource: v12.1/rules/patterns/R.33.sch
 tags: document
 generated:
-  by: human:sytse.walraven
-  at: 2026-08-26T00:00:00Z
+  by: claude-code/opus-5-5
+  at: 2026-11-10T00:00:00Z
 sources:
-  - resource: "../../doc/NLCSValidatieRegels.xml"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
-  - resource: "../../validation_schemas/abstract_patterns/v12/document/aanwezigheid_bestand_bijlage_aanlegtechniek.sch"
+  - resource: "../../v12.1/rules/abstract_patterns/document/aanwezigheid_bestand_bijlage_aanlegtechniek.sch"
     title: "aanwezigheid_bestand_bijlage_aanlegtechniek.sch"
 ---
 
@@ -26,4 +26,4 @@ A directional-drilling installation technique must be documented with a drilling
   - `check-bestand-bijlage-present`: at least one related AbestandBijlage must exist (message `object-not-present`, placeholder `Abestandbijlage`).
   - `bestandbijlage-must-be-gestuurde-boring`: the related AbestandBijlage's SoortBestand must equal "Gestuurde boring" (message `soort-bestand-not-correct`).
 
-Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model) for the exact values.
+Severity for this rule varies by scope; see [scope × severity matrix](../domain/scope-severity-model.md) for the exact values.

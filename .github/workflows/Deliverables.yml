@@ -35,15 +35,22 @@ jobs:
             lib/
             transpile.xsl
             xerces-cli.jar
-            NLCS_Netbeheer.xsd
-            NLCS_Netbeheer_Keuzelijst.xsd
+            schemas/
           if-no-files-found: warn
 
+      # Before any version is transpiled: main_scope_checks.sch includes the scope-checked
+      # abstract patterns of the versions it inherits from
       - name: Add scope checks
-        run: scripts/add_scope_checks.sh
+        run: |
+          for SCOPE_VERSION in $(scripts/versions.sh list); do
+            scripts/add_scope_checks.sh "$SCOPE_VERSION"
+          done
 
       - name: Transpile Schematron to XSL
-        run: java -jar saxon-he.jar -xsl:transpile.xsl -s:validation_schemas/base_scope_checks/v12.sch -o:validation_schemas/base_scope_checks/v12.xsl
+        run: |
+          for VERSION in $(scripts/versions.sh list); do
+            java -jar saxon-he.jar -xsl:transpile.xsl -s:$VERSION/rules/main_scope_checks.sch -o:$VERSION/rules/transpiled_phases/main_scope_checks.xsl
+          done
 
       - name: Bundle deliverables
         run: scripts/bundle.sh

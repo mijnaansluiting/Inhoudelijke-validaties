@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NLCSnetbeheer VersieNummer="12.1" xmlns:keuzelijst="NLCSnetbeheer"
+               xmlns:gml="http://www.opengis.net/gml/3.2"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="NS_NLCSnetbeheer https://schemas.mijnaansluiting.nl/V12.1/NLCS_NetbeheerEnexisV12.1Import_Keuzelijst.xsd"
+               xmlns="NS_NLCSnetbeheer">
+    <AprojectReferentie>
+        <ID>A</ID>
+        <Projectnummer>1</Projectnummer>
+        <Netbeheerder>Enexis</Netbeheerder>
+        <NaamAannemer></NaamAannemer>
+        <Tekeningtype>BESTAANDE SITUATIE</Tekeningtype>
+        <Geometry></Geometry>
+    </AprojectReferentie>
+
+    <Aaanlegtechniek>
+        <ID>B</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Aaanlegtechniek>
+
+    <AbeschermingVlak>
+        <ID>C</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </AbeschermingVlak>
+
+    <Akunstwerk>
+        <ID>D</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Akunstwerk>
+
+    <Amantelbuis>
+        <ID>E</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Amantelbuis>
+
+    <Eaarddraad>
+        <ID>F</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaarddraad>
+
+    <Eaardmof>
+        <ID>G</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardmof>
+
+    <Eaardpen>
+        <ID>H</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eaardpen>
+
+    <Eoliedrukinstallatie>
+        <ID>I</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukinstallatie>
+
+    <Eoliedrukleiding>
+        <ID>J</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Eoliedrukleiding>
+
+    <Gafsluiter>
+        <ID>K</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gafsluiter>
+
+    <Gaftakzadel>
+        <ID>L</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gaftakzadel>
+
+    <GappendageOverig>
+        <ID>M</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GappendageOverig>
+
+    <Gblaasgatzadel>
+        <ID>N</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gblaasgatzadel>
+
+    <Geindstuk>
+        <ID>O</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Geindstuk>
+
+    <Gisolatiestuk>
+        <ID>P</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gisolatiestuk>
+
+    <Gleiding>
+        <ID>Q</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleiding>
+
+    <Gleidingafblaas>
+        <ID>R</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gleidingafblaas>
+
+    <Gmeetpunt>
+        <ID>S</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gmeetpunt>
+
+    <Gontspanningselement>
+        <ID>T</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gontspanningselement>
+
+    <Goverdrachtspunt>
+        <ID>U</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Goverdrachtspunt>
+
+    <Govergangsstuk>
+        <ID>V</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Govergangsstuk>
+
+    <Gsifon>
+        <ID>W</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gsifon>
+
+    <Gstation>
+        <ID>X</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Gstation>
+
+    <GtStuk>
+        <ID>Y</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GtStuk>
+
+    <GverticaleBocht>
+        <ID>Z</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </GverticaleBocht>
+
+    <HSkabel>
+        <ID>AA</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSkabel>
+
+    <HSmof>
+        <ID>AB</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSmof>
+
+    <HSstation>
+        <ID>AC</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </HSstation>
+
+    <KBanode>
+        <ID>AD</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBanode>
+
+    <KBdrainage>
+        <ID>AE</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBdrainage>
+
+    <KBgelijkrichter>
+        <ID>AF</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBgelijkrichter>
+
+    <KBmeetdraad>
+        <ID>AG</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetdraad>
+
+    <KBmeetpaal>
+        <ID>AH</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBmeetpaal>
+
+    <KBobject>
+        <ID>AI</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </KBobject>
+
+    <LSkabel>
+        <ID>AJ</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkabel>
+
+    <LSkast>
+        <ID>AK</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSkast>
+
+    <LSmof>
+        <ID>AL</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSmof>
+
+    <LSoverdrachtspunt>
+        <ID>AM</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </LSoverdrachtspunt>
+
+    <MSkabel>
+        <ID>AN</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSkabel>
+
+    <MSmof>
+        <ID>AO</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSmof>
+
+    <MSoverdrachtspunt>
+        <ID>AP</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSoverdrachtspunt>
+
+    <MSstation>
+        <ID>AQ</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </MSstation>
+
+    <OVLoverdrachtspunt>
+        <ID>AR</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </OVLoverdrachtspunt>
+
+    <Tbuis>
+        <ID>AS</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tbuis>
+
+    <TbuisAppendage>
+        <ID>AT</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </TbuisAppendage>
+
+    <Tkabel>
+        <ID>AU</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tkabel>
+
+    <Tmof>
+        <ID>AV</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tmof>
+
+    <Toverdrachtspunt>
+        <ID>AW</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Toverdrachtspunt>
+
+    <Tstation>
+        <ID>AX</ID>
+        <Status>VERWIJDERD</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry></Geometry>
+    </Tstation>
+</NLCSnetbeheer>
