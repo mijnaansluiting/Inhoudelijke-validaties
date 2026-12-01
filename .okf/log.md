@@ -1,6 +1,16 @@
 # Update Log
 
 ## 2026-12-01
+* **Update**: objects with Status VERWIJDERD no longer count as connected:
+  the connectivity index leaves them out (R.20, R.22, R.23, R.25, R.26,
+  R.39) and R.21 skips them as end points (`ma:is-verwijderd`). The rules
+  still check a VERWIJDERD object itself when it is in scope. Added the
+  decision [verwijderd-objects-not-connected](./decisions/verwijderd-objects-not-connected.md)
+  and updated the pages of those seven rules,
+  [connectivity-index-and-geometry-caching](./decisions/connectivity-index-and-geometry-caching.md)
+  and [xsl-function-libraries](./architecture/xsl-function-libraries.md).
+  [scope-coverage-tests](./testing/scope-coverage-tests.md) now notes that the
+  scope template's shared ID `0000` crashes the connectivity index.
 * **Update**: R.26 reads the required number of cables per Functie from the
   new `MofFunctieVereisteVerbindingen` config list
   (`ma:required-connections-for-mof-functie`), which replaces the

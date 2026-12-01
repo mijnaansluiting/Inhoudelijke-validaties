@@ -6,7 +6,7 @@ resource: v12.1/test/scope_validation_data/scope_template.xml
 tags: testing
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-02T00:00:00Z
+  at: "2026-12-01T11:47:12Z"
 sources:
   - resource: "../../scripts/validate_scopes.sh"
     title: "validate_scopes.sh"
@@ -40,4 +40,22 @@ This runs as the `validate-scopes` job of the `CI` workflow — see
 [ci/workflows](../ci/workflows.md). It's the reason
 [scope-bound-vs-scopeless-rules](../decisions/scope-bound-vs-scopeless-rules.md)
 exists as a decision record: gaps caught by this suite are what drove past
-fixes to which rules are unconditionally in-scope.
+fixes to which rules are unconditionally in-scope. It is also why rules ignore
+VERWIJDERD objects only as connection partners and still check them as rule
+context: see [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md).
+
+# Known issue: duplicate IDs in the template
+
+Every object in `scope_template.xml` has ID `0000`. The
+[connectivity index](../decisions/connectivity-index-and-geometry-caching.md)
+is a map keyed by ID, so validating a generated object fails with
+`XTDE3365 Duplicate key in constructed map: {0000}` as soon as a connectivity
+rule (R.20, R.22, R.23, R.25, R.26, R.39) is in scope. This was reproduced locally
+on 2026-12-01 for "Definitief Ontwerp", Status NIEUW, Bedrijfstoestand IN BEDRIJF.
+Generated objects with Status VERWIJDERD are not affected, because the index
+leaves them out.
+
+`validate_scopes.sh` does not stop on that error. The coverage check then reads
+no output, and its `expected`/`found`/`missing`/`unexpected` variables keep the
+values of the previous object, so the crash can go unreported. Giving every
+template object a unique ID would avoid it.

@@ -6,7 +6,7 @@ resource: v12.1/rules/patterns/R.20.sch
 tags: topologie
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-12-01T11:47:12Z"
 sources:
   - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
@@ -23,6 +23,7 @@ This rule verifies that point objects (Geometry of type `gml:Point`) in the elec
 - Condition: a point object may not float; it must be connected to the correct kabel:
   - `MSmof` and `MSoverdrachtspunt` must be connected to an `MSkabel` — the pattern parses the point's `Geometry` and asserts (`point-connected-to-kabel`) that it touches at least one `MSkabel/Geometry` line.
   - `Eaardmof`, `LSmof`, `LSoverdrachtspunt`, and `OVLoverdrachtspunt` must be connected to an `LSkabel` — the same assertion is checked against `LSkabel/Geometry` lines.
+- A cable with Status VERWIJDERD doesn't count, so a point object that only touches a removed cable is not connected; see [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md).
 
 This point-to-cable topology check is complemented by [R.21](./R.21.md), which validates the cable-side topology (valid end points of a kabel).
 

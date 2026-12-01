@@ -5,7 +5,7 @@ description: Why R.20, R.22, R.23, R.25, R.26, and R.39 now share one precompute
 tags: decision, performance, geometry
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-27T00:00:00Z
+  at: "2026-12-01T11:47:12Z"
 sources:
   - resource: "../../v12.1/xsl_functions/connectivity_functions.xsl"
     title: "connectivity_functions.xsl"
@@ -71,6 +71,14 @@ computed lazily once per validation run and reused by all 6 rules:
 - R.20, R.22, R.23, R.25, R.26, and R.39's abstract patterns were rewritten
   to call these functions. Every `<assert>` test/message is byte-for-byte
   unchanged — only the source of each `$connected_*` variable changed.
+- **Later change (2026-12-01):** objects with Status VERWIJDERD are left out of
+  both populations, so they never count as connected; see
+  [verwijderd-objects-not-connected](./verwijderd-objects-not-connected.md).
+- The maps are keyed by `nlcs:ID`, so the index assumes IDs are unique, as
+  the XSD's `xs:ID` type requires. A document in which two covered objects
+  share an ID fails while building the map (`XTDE3365 Duplicate key in
+  constructed map`); see [scope-coverage-tests](../testing/scope-coverage-tests.md)
+  for where that happens.
 
 This eliminates the ×6 duplicated computation (built once instead of once
 per rule) and replaces R.22/R.23's O(cables² × moffen) nested rescan with

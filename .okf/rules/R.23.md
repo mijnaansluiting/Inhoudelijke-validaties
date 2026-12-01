@@ -6,7 +6,7 @@ resource: v12.1/rules/patterns/R.23.sch
 tags: netlogica
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-27T00:00:00Z
+  at: "2026-12-01T11:47:12Z"
 sources:
   - id: issue-121
     resource: "https://github.com/mijnaansluiting/Inhoudelijke-validaties/issues/121"
@@ -46,6 +46,7 @@ Cables spliced together through a joint represent one continuous circuit, so cer
   Bedrijfstoestand and Verbindingnummer must always be equal. The relaxation is applied per mof: a cable with an AANSLUIT AFTAK on one end and a VERBINDING on the other is still fully compared to the cable behind the VERBINDING.
 - An LSkabel connected to an LSmof with Functie AFTAK EINDMOF must have Subnettype DISTRIBUTIE (the mof itself is AANSLUITNET).
 - MSkabel is unaffected: no MSmof Functie relaxes a comparison.
+- Moffen and cables with Status VERWIJDERD are ignored, so a removed cable behind a mof is not compared; see [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md).
 
 See [R.39](./R.39.md), which also validates a shared attribute — Verbindingnummer — across connected cables/joints. The mof/kabel touch relationship this rule composes (touch, then touch-via-mof) is served by a shared connectivity index rather than a per-kabel rescan; see [connectivity-index-and-geometry-caching](../decisions/connectivity-index-and-geometry-caching.md).
 
