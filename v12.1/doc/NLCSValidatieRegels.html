@@ -612,6 +612,12 @@
                met LSkabel<br>				</td>
          </tr>
          <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Objecten met Status VERWIJDERD worden overgeslagen bij het bepalen van verbindingen,
+               ook als hun geometrie een ander object raakt. Een punt object dat alleen een kabel
+               met Status VERWIJDERD raakt, is dus niet verbonden.</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
             <td class="validatieDocumentatieCell">
                <table class="validatieDocumentatieTable">
@@ -661,6 +667,12 @@
                alleen gerund op begin- en eindpunten binnen het projectgebied<br>				</td>
          </tr>
          <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Objecten met Status VERWIJDERD worden overgeslagen als eindpunt, ook als hun geometrie
+               de kabel raakt. Een kabel die eindigt op een object met Status VERWIJDERD heeft daar
+               dus geen geldig eindpunt.</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
             <td class="validatieDocumentatieCell">
                <table class="validatieDocumentatieTable">
@@ -695,6 +707,11 @@
             <td class="validatieDocumentatieCell"><b>Definitie </b></td>
             <td class="validatieDocumentatieCell"><br>				Kabels die d.m.v. moffen met elkaar zijn verbonden moeten van het zelfde netvlak
                zijn:<br>					- LSKabel via LSmof met andere LSkabel<br>					- MSKabel via MSmof met andere MSkabel<br>					</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Moffen en kabels met Status VERWIJDERD worden overgeslagen bij het bepalen welke kabels
+               met elkaar verbonden zijn, ook als hun geometrie een ander object raakt.</td>
          </tr>
          <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
@@ -734,7 +751,9 @@
             <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
             <td class="validatieDocumentatieCell">De vergelijking wordt per mof gedaan. Een kabel met aan de ene kant een AANSLUIT AFTAK
                en aan de andere kant een VERBINDING wordt dus volledig vergeleken met de kabel achter
-               de VERBINDING.</td>
+               de VERBINDING. Moffen en kabels met Status VERWIJDERD worden overgeslagen bij het
+               bepalen welke kabels met elkaar verbonden zijn, ook als hun geometrie een ander object
+               raakt.</td>
          </tr>
          <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
@@ -798,6 +817,11 @@
                gecontroleerd.<br>			</td>
          </tr>
          <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Kabels met Status VERWIJDERD worden overgeslagen, ook als hun geometrie de mof raakt:
+               ze tellen niet mee als verbonden kabel en hun Fase wordt niet vergeleken.</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
             <td class="validatieDocumentatieCell">
                <table class="validatieDocumentatieTable">
@@ -829,6 +853,11 @@
             <td class="validatieDocumentatieCell"><br>				Afhankelijk van de Functie moet er een aantal kabels verbonden zijn met de mof:<br>				- EINDMOF, EINDDOP, LOODKOP, EIND GEAARD, AFTAK EINDMOF: 1 kabel<br>				- VERBINDING, ZEGELWIJZIGING, MANTELREPARATIE, AANSLUIT AFTAK, AFTAK NIET SPLITSEND:
                2 kabels<br>				- AFTAK SPLITSEND, COMBI LS OV: 3 kabels<br>				- 3FASE 3x1FASE: 4 kabels<br>				N.B. Een Eaardmof heeft geen functie, deze dient verbonden te zijn met minstens
                1 Eaarddraad.<br>			</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Kabels en Eaarddraden met Status VERWIJDERD worden overgeslagen, ook als hun geometrie
+               de mof raakt: ze tellen niet mee voor het aantal verbonden kabels.</td>
          </tr>
          <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>
@@ -1202,6 +1231,11 @@
             <td class="validatieDocumentatieCell"><b>Definitie </b></td>
             <td class="validatieDocumentatieCell"><br>				De verbonden MS/LSkabel objecten aan een MS/LSmof moeten dezelfde waarde hebben
                voor het kenmerk Verbindingnummer.<br>			</td>
+         </tr>
+         <tr class="validatieDocumentatieRow">
+            <td class="validatieDocumentatieCell"><b>Toelichting </b></td>
+            <td class="validatieDocumentatieCell">Kabels met Status VERWIJDERD worden overgeslagen, ook als hun geometrie de mof raakt:
+               hun Verbindingnummer wordt niet vergeleken.</td>
          </tr>
          <tr class="validatieDocumentatieRow">
             <td class="validatieDocumentatieCell"><b>ValidatieObjecten </b></td>

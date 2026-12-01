@@ -6,7 +6,7 @@ resource: v12.1/rules/patterns/R.26.sch
 tags: inhoud-waarde
 generated:
   by: claude-code/opus-5-5
-  at: "2026-12-01T09:26:57Z"
+  at: "2026-12-01T11:47:12Z"
 sources:
   - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
@@ -62,7 +62,9 @@ number its Functie requires. An Eaardmof has no Functie and only needs to touch 
   [connectivity-index-and-geometry-caching](../decisions/connectivity-index-and-geometry-caching.md).
 - A cable that runs through the mof counts once, the same as a cable that ends there. The count alone does not
   show whether the main cable is split at the mof (AFTAK SPLITSEND) or runs through it (AFTAK NIET SPLITSEND).
-- The Status of a cable is not considered, so a VERWIJDERD cable that touches the mof is counted too.
+- A cable with Status VERWIJDERD is not counted, even when it touches the mof; see
+  [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md). A VERWIJDERD mof in scope is still checked, and
+  then has no connected cables.
 
 ## Unknown Functie
 
@@ -91,8 +93,9 @@ LSmof and MSmof. Only the XSD restricts which Functie values each mof type accep
 
 `v12.1/test/rule_validation_data/R.26/` has a passing and a failing fixture for every mof type and Functie the
 XSD allows, named `<moftype>_<functie>.xml` (for example `lsmof_aftak_niet_splitsend.xml`), plus failing
-`lsmof_no_function.xml` and `msmof_no_function.xml` and a passing and failing `eaardmof.xml`. Each failing
-fixture produces exactly one assert. See [rule-test-fixtures](../testing/rule-test-fixtures.md).
+`lsmof_no_function.xml` and `msmof_no_function.xml` and a passing and failing `eaardmof.xml`. The
+`<moftype>_verbinding_verwijderd_kabel.xml` fixtures and failing `eaardmof_verwijderd_eaarddraad.xml` show that
+VERWIJDERD cables and aarddraden are not counted. Each failing fixture produces exactly one assert. See [rule-test-fixtures](../testing/rule-test-fixtures.md).
 
 Severity for this rule varies by scope; see [scope-severity-model](../domain/scope-severity-model.md) for the
 scope × severity matrix.

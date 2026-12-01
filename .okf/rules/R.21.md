@@ -6,7 +6,7 @@ resource: v12.1/rules/patterns/R.21.sch
 tags: topologie
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-12-01T11:47:12Z"
 sources:
   - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
     title: "NLCS Validatieregels catalog"
@@ -32,6 +32,7 @@ Every cable must be properly connected at both ends: a dangling start or end poi
 
 - A cable's start point is checked for point-connection (or, for MSstation/LSkast, area-touching) against the geometries of the applicable endpoint types; the same check is done independently for the end point.
 - The check is skipped entirely for cables with Bedrijfstoestand "VERLATEN".
+- An end-point object with Status VERWIJDERD is not a valid end point: each lookup filters with `ma:is-verwijderd`; see [verwijderd-objects-not-connected](../decisions/verwijderd-objects-not-connected.md).
 - Each endpoint check is only performed when that endpoint lies within the project area (`AprojectReferentie`); endpoints outside the project area are not evaluated.
 - Failing endpoints are reported with their geometry (via `ma:create-gml-point`) so the offending point can be located on the map.
 

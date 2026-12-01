@@ -99,6 +99,13 @@
         <sequence select="$element and normalize-space($element)"/>
     </function>
 
+    <!-- Whether the object has Status VERWIJDERD. A removed object can still touch other objects in a file, but
+         must not count as connected to them: the connectivity index (connectivity_functions.xsl) and R.21 skip it -->
+    <function name="ma:is-verwijderd" as="xs:boolean">
+        <param name="nlcs_object" as="node()"/>
+        <sequence select="$nlcs_object/nlcs:Status = 'VERWIJDERD'"/>
+    </function>
+
     <!-- Returns an <attribute> element with the name of every given attribute that is missing or empty on the object -->
     <function name="ma:missing-attributes" as="element()*">
         <param name="object" as="element()"/>
