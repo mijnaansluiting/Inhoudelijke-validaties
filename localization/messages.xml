@@ -251,6 +251,14 @@
       Het aantal verplichte verbindingen voor een mof met functie {1} kan niet worden vastgesteld.
     </message-text>
   </message>
+  <message id="eaardmof-not-connected-to-eaarddraad">
+    <message-text xml:lang="en">
+      An earthing joint must be connected to at least 1 earthing wire.
+    </message-text>
+    <message-text xml:lang="nl">
+      Een aardmof moet verbonden zijn met minstens 1 aarddraad.
+    </message-text>
+  </message>
   <message id="phases-are-incorrect">
     <message-text xml:lang="en">
       The expected phases for the connected cables are incorrect. Expected {1}, but got {2}.
@@ -259,14 +267,6 @@
       De verwachte faseaanduidingen voor de verbonden kabels zijn incorrect.
       De volgende faseaanduidingen zijn verwacht: {1}
       Maar de volgende zijn gevonden: {2}
-    </message-text>
-  </message>
-  <message id="existing-cable-not-connected-to-new-cable">
-    <message-text xml:lang="nl">
-      Een aftakmof op een bestaande kabel moet verbonden zijn aan een nieuwe kabel.
-    </message-text>
-    <message-text xml:lang="en">
-      A branch joint on an existing cable needs to be connected to a new cable.
     </message-text>
   </message>
   <message id="verplaatsing-has-no-original">

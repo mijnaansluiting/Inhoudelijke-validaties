@@ -12,12 +12,12 @@
         <Tekeningtype>BESTAANDE SITUATIE</Tekeningtype>
         <Geometry></Geometry>
     </AprojectReferentie>
-    
+
     <LSmof>
         <ID>B</ID>
         <Status>BESTAAND</Status>
         <Bedrijfstoestand>GEEN</Bedrijfstoestand>
-        <Functie>AFTAK SPLITSEND</Functie>
+        <Functie>AFTAK NIET SPLITSEND</Functie>
         <Geometry>
             <gml:Point
                 srsDimension="3"
@@ -28,7 +28,7 @@
             </gml:Point>
         </Geometry>
     </LSmof>
-    
+
     <LSkabel>
         <ID>C</ID>
         <Status>BESTAAND</Status>
@@ -44,7 +44,7 @@
             </gml:LineString>
         </Geometry>
     </LSkabel>
-    
+
     <LSkabel>
         <ID>D</ID>
         <Status>BESTAAND</Status>
@@ -60,5 +60,5 @@
             </gml:LineString>
         </Geometry>
     </LSkabel>
-    
+
 </NLCSnetbeheer>

@@ -6,7 +6,7 @@ resource: configuration/sys_config.xml
 tags: configuration
 generated:
   by: claude-code/opus-5-5
-  at: 2026-11-10T00:00:00Z
+  at: "2026-12-01T09:26:57Z"
 sources:
   - resource: "../../configuration/sys_config.xml"
     title: "sys_config.xml"
@@ -33,10 +33,7 @@ block.
 | Field | Value (v12.1) | Used by |
 |---|---|---|
 | `DecimalPrecision` | `3` | Numeric rounding precision used across geometric/numeric comparisons. |
-| `MofFuncties/Aftak` | `AFTAK SPLITSEND` | [R.26](../rules/R.26.md) — maps joint Functie values to the "Aftak" category. |
-| `MofFuncties/Eind` | `EINDMOF`, `EINDDOP`, `LOODKOP`, `EIND GEAARD` | [R.26](../rules/R.26.md) — "Eind" category. |
-| `MofFuncties/Verbinding` | `VERBINDING`, `ZEGELWIJZIGING`, `MANTELREPARATIE` | [R.26](../rules/R.26.md) — "Verbinding" category. |
-| `MofFuncties/Faseovergang` | `3FASE 3x1FASE` | [R.26](../rules/R.26.md) — "Faseovergang" category. |
+| `MofFunctieVereisteVerbindingen/Functie[@naam]` | 13 joint Functie values, each with its required number of cables (1 to 4), e.g. `<Functie naam="AFTAK SPLITSEND">3</Functie>` | [R.26](../rules/R.26.md) — read by `ma:required-connections-for-mof-functie`; one list for LSmof and MSmof. |
 | `ToegestaandeInmeetwijzen/Inmeetwijze` | `GPS`, `Tachymeter` | [R.37](../rules/R.37.md) — allowed survey-method values. |
 | `GisIdAssetsIdExceptions/NoGisIdRequired` | `AmantelbuisInhoud` | [R.5](../rules/R.5.md) — object types exempt from the GisId requirement. |
 | `MantelbuisInhoudMaxAfstand` | `1` (meter) | [R.36](../rules/R.36.md) — max allowed distance between a protection pipe and its content. |
