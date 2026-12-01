@@ -415,11 +415,10 @@
 			<soort>Inhoud waarde</soort>
 			<definitie>
 				Afhankelijk van de Functie moet er een aantal kabels verbonden zijn met de mof:
-				- EINDMOF, EINDDOP, LOODKOP, EIND GEAARD: 1 kabel
-				- VERBINDING, ZEGELWIJZIGING, MANTELREPARATIE: 2 kabels
+				- EINDMOF, EINDDOP, LOODKOP, EIND GEAARD, AFTAK EINDMOF: 1 kabel
+				- VERBINDING, ZEGELWIJZIGING, MANTELREPARATIE, AANSLUIT AFTAK, AFTAK NIET SPLITSEND: 2 kabels
+				- AFTAK SPLITSEND, COMBI LS OV: 3 kabels
 				- 3FASE 3x1FASE: 4 kabels
-				- AFTAK (op bestaande kabel): 2 kabels: 1 nieuwe en moet op een bestaande liggen evt met marge.
-				- AFTAK (op nieuwe kabel): 3 kabels.
 				N.B. Een Eaardmof heeft geen functie, deze dient verbonden te zijn met minstens 1 Eaarddraad.
 			</definitie>
 			<validatieObjecten>

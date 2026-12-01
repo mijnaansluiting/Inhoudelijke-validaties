@@ -13,9 +13,9 @@
                        error((), 'No sys_config block for version ' || $active_version))[1]"/>
   </variable>
 
-  <function name="ma:map-mof-functie" as="xs:string">
-    <param name="functie" as="xs:string"/>
-    <sequence select="name(($active_config/MofFuncties/*[Functie = $functie]))"/>
+  <function name="ma:required-connections-for-mof-functie" as="xs:integer">
+    <param name="functie" as="xs:string?"/>
+    <sequence select="($active_config/MofFunctieVereisteVerbindingen/Functie[@naam = $functie], -1)[1]"/>
   </function>
 
   <function name="ma:allowed-inmeetwijzen" as="xs:string*">

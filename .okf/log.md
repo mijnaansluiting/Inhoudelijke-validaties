@@ -1,5 +1,19 @@
 # Update Log
 
+## 2026-12-01
+* **Update**: R.26 reads the required number of cables per Functie from the
+  new `MofFunctieVereisteVerbindingen` config list
+  (`ma:required-connections-for-mof-functie`), which replaces the
+  `MofFuncties` categories and `ma:map-mof-functie`. It covers the LSmof
+  functies AANSLUIT AFTAK, AFTAK EINDMOF, AFTAK NIET SPLITSEND and COMBI LS
+  OV. The "aftak op bestaande kabel" case and its message
+  `existing-cable-not-connected-to-new-cable` were removed, and the Eaardmof
+  assert got its own message `eaardmof-not-connected-to-eaarddraad`.
+  Regenerated [R.26](./rules/R.26.md) and updated
+  [sys-config](./config/sys-config.md),
+  [localization-messages](./config/localization-messages.md) and
+  [xsl-function-libraries](./architecture/xsl-function-libraries.md).
+
 ## 2026-11-27
 * **Update**: removed every reference to files that are not tracked in git
   (`COORD_PARSING_BENCHMARK.md`, `benchmark.sh`, `benchmark.xml`, the

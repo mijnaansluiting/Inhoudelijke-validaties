@@ -12,12 +12,12 @@
         <Tekeningtype>BESTAANDE SITUATIE</Tekeningtype>
         <Geometry></Geometry>
     </AprojectReferentie>
-    
+
     <LSmof>
         <ID>B</ID>
         <Status>BESTAAND</Status>
         <Bedrijfstoestand>GEEN</Bedrijfstoestand>
-        <Functie>AFTAK SPLITSEND</Functie>
+        <Functie>COMBI LS OV</Functie>
         <Geometry>
             <gml:Point
                 srsDimension="3"
@@ -28,7 +28,7 @@
             </gml:Point>
         </Geometry>
     </LSmof>
-    
+
     <LSkabel>
         <ID>C</ID>
         <Status>BESTAAND</Status>
@@ -39,15 +39,31 @@
                 srsName="EPSG:7415">
                 <gml:posList>
                     40 160 0
-                    340 160 0
+                    240 160 0
                 </gml:posList>
             </gml:LineString>
         </Geometry>
     </LSkabel>
-    
+
     <LSkabel>
         <ID>D</ID>
-        <Status>NIEUW</Status>
+        <Status>BESTAAND</Status>
+        <Bedrijfstoestand>GEEN</Bedrijfstoestand>
+        <Geometry>
+            <gml:LineString
+                srsDimension="3"
+                srsName="EPSG:7415">
+                <gml:posList>
+                    440 160 0
+                    240 160 0
+                </gml:posList>
+            </gml:LineString>
+        </Geometry>
+    </LSkabel>
+
+    <LSkabel>
+        <ID>E</ID>
+        <Status>BESTAAND</Status>
         <Bedrijfstoestand>GEEN</Bedrijfstoestand>
         <Geometry>
             <gml:LineString
@@ -60,5 +76,5 @@
             </gml:LineString>
         </Geometry>
     </LSkabel>
-    
+
 </NLCSnetbeheer>

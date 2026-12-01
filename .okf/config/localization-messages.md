@@ -6,7 +6,7 @@ resource: localization/messages.xml
 tags: configuration, localization
 generated:
   by: claude-code/opus-5-5
-  at: "2026-11-30T09:32:33Z"
+  at: "2026-12-01T09:26:57Z"
 sources:
   - resource: "../../localization/messages.xml"
     title: "messages.xml"
@@ -54,7 +54,7 @@ others are specific to a single rule (e.g.
 | `connected-cable-does-not-match-property` | [R.23](../rules/R.23.md) — joined cables differ in a shared attribute. |
 | `fase-not-the-same-as-uitvoering` | [R.24](../rules/R.24.md) — Fase/Uitvoering mismatch. |
 | `connected-fases-not-allowed` / `connected-fases-do-not-match` / `connected-fases-do-not-split` | [R.25](../rules/R.25.md) — phase-combination checks at a joint. |
-| `cable-amount-incorrect` / `cable-amount-unknown` / `existing-cable-not-connected-to-new-cable` | [R.26](../rules/R.26.md) — cable-count-vs-Functie checks. |
+| `cable-amount-incorrect` / `cable-amount-unknown` / `eaardmof-not-connected-to-eaarddraad` | [R.26](../rules/R.26.md) — cable count vs. Functie, and an Eaardmof without an Eaarddraad. |
 | `mantelbuis-inhoud-diameter-larger-than-own` | [R.27](../rules/R.27.md) — nested duct diameter too large. |
 | `inhoud-found` / `inhoud-not-found` | [R.28](../rules/R.28.md) — duct-content presence/absence vs Bedrijfstoestand. |
 | `verplaatsing-incorrectly-applied` | [R.29](../rules/R.29.md) — relocation not recorded with a matching pair. |
