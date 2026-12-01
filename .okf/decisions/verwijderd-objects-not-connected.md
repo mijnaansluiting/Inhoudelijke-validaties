@@ -5,7 +5,7 @@ description: Why a removed object that still touches a cable, mof or station is 
 tags: decision, geometry, connectivity
 generated:
   by: claude-code/opus-5-5
-  at: "2026-12-01T11:46:05Z"
+  at: "2026-12-01T12:02:44Z"
 sources:
   - resource: "https://github.com/mijnaansluiting/Inhoudelijke-validaties/commit/e5d28afc5f1d15fa443c8d5d2fd3d8165bbd64bc"
     title: "e5d28af — Skip objects with Status VERWIJDERD when checking for connected geometries"
@@ -15,6 +15,10 @@ sources:
     title: "helper_functions.xsl (ma:is-verwijderd)"
   - resource: "../../v12.1/rules/abstract_patterns/topologie/geldig_eindpunt_kabel.sch"
     title: "geldig_eindpunt_kabel.sch (R.21)"
+  - resource: "https://github.com/mijnaansluiting/Inhoudelijke-validaties/commit/8c9fa10544e6c922d586253da94e611c589f148a"
+    title: "8c9fa10 — Add VERWIJDERD exception explicitly to the docs"
+  - resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
+    title: "NLCS Validatieregels catalog (toelichting of R.20–R.23, R.25, R.26, R.39)"
 ---
 
 # Context
@@ -39,6 +43,14 @@ touches another object.
 - [R.21](../rules/R.21.md) doesn't use the index, so its end-point lookups (moffen, overdrachtspunten,
   aardpennen, stations, kasten) filter out VERWIJDERD objects themselves. The project area lookup is
   unchanged.
+
+# Documentation
+
+The [rule catalog](../architecture/rule-catalog.md) states this in the `toelichting` of each of the seven
+rules, in Dutch and phrased for that rule, e.g. for R.26: "Kabels en Eaarddraden met Status VERWIJDERD worden
+overgeslagen, ook als hun geometrie de mof raakt: ze tellen niet mee voor het aantal verbonden kabels." R.23
+already had a `toelichting`, so the sentence is appended to it. The generated `NLCSValidatieRegels.html` shows
+the same text.
 
 # Removed objects are still checked themselves
 
