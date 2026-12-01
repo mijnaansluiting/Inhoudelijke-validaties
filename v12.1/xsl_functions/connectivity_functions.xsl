@@ -31,13 +31,17 @@
          side-stepping that evaluation path entirely.
          ========================================================== -->
 
-    <!-- populations covered by the index -->
+    <!-- populations covered by the index. Objects with Status VERWIJDERD are left out: they are removed, so
+         they connect to nothing, even when their geometry still touches another object. Every function
+         below therefore ignores them, and returns nothing when given one -->
     <variable name="connectivity_points" as="node()*"
-        select="//nlcs:MSmof | //nlcs:LSmof | //nlcs:Eaardmof |
-                //nlcs:MSoverdrachtspunt | //nlcs:LSoverdrachtspunt | //nlcs:OVLoverdrachtspunt"/>
+        select="(//nlcs:MSmof | //nlcs:LSmof | //nlcs:Eaardmof |
+                 //nlcs:MSoverdrachtspunt | //nlcs:LSoverdrachtspunt | //nlcs:OVLoverdrachtspunt)
+                [not(ma:is-verwijderd(.))]"/>
 
     <variable name="connectivity_lines" as="node()*"
-        select="//nlcs:MSkabel | //nlcs:LSkabel | //nlcs:HSkabel | //nlcs:Eaarddraad"/>
+        select="(//nlcs:MSkabel | //nlcs:LSkabel | //nlcs:HSkabel | //nlcs:Eaarddraad)
+                [not(ma:is-verwijderd(.))]"/>
 
     <!-- dereference a touched object's nlcs:ID back to the real source-document node -->
     <key name="connectivity-point-by-id"

@@ -13,17 +13,17 @@
         <let name="start_point_connected"
             value="
                 (
-                    some $msmof_geometry in //nlcs:MSmof/nlcs:Geometry 
+                    some $msmof_geometry in //nlcs:MSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($msmof_geometry))
                 )
                 or
                 (
-                    some $msoverdrachtspunt_geometry in //nlcs:MSoverdrachtspunt/nlcs:Geometry
+                    some $msoverdrachtspunt_geometry in //nlcs:MSoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($msoverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($start_point, ma:parse-area($msstation_geometry))
                 )
             "/>
@@ -31,17 +31,17 @@
         <let name="end_point_connected"
             value="
                 (
-                    some $msmof_geometry in //nlcs:MSmof/nlcs:Geometry 
+                    some $msmof_geometry in //nlcs:MSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($msmof_geometry))
                 )
                 or
                 (
-                    some $msoverdrachtspunt_geometry in //nlcs:MSoverdrachtspunt/nlcs:Geometry
+                    some $msoverdrachtspunt_geometry in //nlcs:MSoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($msoverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($end_point, ma:parse-area($msstation_geometry))
                 )
             "/>
@@ -90,27 +90,27 @@
         <let name="start_point_connected"
             value="
                 (
-                    some $lsmof_geometry in //nlcs:LSmof/nlcs:Geometry 
+                    some $lsmof_geometry in //nlcs:LSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($lsmof_geometry))
                 )
                 or
                 (
-                    some $lsoverdrachtspunt_geometry in //nlcs:LSoverdrachtspunt/nlcs:Geometry
+                    some $lsoverdrachtspunt_geometry in //nlcs:LSoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($lsoverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $ovloverdrachtspunt_geometry in //nlcs:OVLoverdrachtspunt/nlcs:Geometry
+                    some $ovloverdrachtspunt_geometry in //nlcs:OVLoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($ovloverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($start_point, ma:parse-area($msstation_geometry))
                 )
                 or
                 (
-                    some $lskast_geometry in //nlcs:LSkast/nlcs:Geometry
+                    some $lskast_geometry in //nlcs:LSkast[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($start_point, ma:parse-area($lskast_geometry))
                 )
             "/>
@@ -118,27 +118,27 @@
         <let name="end_point_connected"
             value="
                 (
-                    some $lsmof_geometry in //nlcs:LSmof/nlcs:Geometry 
+                    some $lsmof_geometry in //nlcs:LSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($lsmof_geometry))
                 )
                 or
                 (
-                    some $lsoverdrachtspunt_geometry in //nlcs:LSoverdrachtspunt/nlcs:Geometry
+                    some $lsoverdrachtspunt_geometry in //nlcs:LSoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($lsoverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $ovloverdrachtspunt_geometry in //nlcs:OVLoverdrachtspunt/nlcs:Geometry
+                    some $ovloverdrachtspunt_geometry in //nlcs:OVLoverdrachtspunt[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($ovloverdrachtspunt_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($end_point, ma:parse-area($msstation_geometry))
                 )
                 or
                 (
-                    some $lskast_geometry in //nlcs:LSkast/nlcs:Geometry
+                    some $lskast_geometry in //nlcs:LSkast[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($end_point, ma:parse-area($lskast_geometry))
                 )
             "/>
@@ -187,32 +187,32 @@
         <let name="start_point_connected"
             value="
                 (
-                    some $lsmof_geometry in //nlcs:LSmof/nlcs:Geometry 
+                    some $lsmof_geometry in //nlcs:LSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($lsmof_geometry))
                 )
                 or
                 (
-                    some $msmof_geometry in //nlcs:MSmof/nlcs:Geometry 
+                    some $msmof_geometry in //nlcs:MSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($msmof_geometry))
                 )
                 or
                 (
-                    some $eaardmof_geometry in //nlcs:Eaardmof/nlcs:Geometry
+                    some $eaardmof_geometry in //nlcs:Eaardmof[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($eaardmof_geometry))
                 )
                 or
                 (
-                    some $eaardpen_geometry in //nlcs:Eaardpen/nlcs:Geometry
+                    some $eaardpen_geometry in //nlcs:Eaardpen[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($start_point, ma:parse-point($eaardpen_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($start_point, ma:parse-area($msstation_geometry))
                 )
                 or
                 (
-                    some $lskast_geometry in //nlcs:LSkast/nlcs:Geometry
+                    some $lskast_geometry in //nlcs:LSkast[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($start_point, ma:parse-area($lskast_geometry))
                 )
             "/>
@@ -220,32 +220,32 @@
         <let name="end_point_connected"
             value="
                 (
-                    some $lsmof_geometry in //nlcs:LSmof/nlcs:Geometry 
+                    some $lsmof_geometry in //nlcs:LSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($lsmof_geometry))
                 )
                 or
                 (
-                    some $msmof_geometry in //nlcs:MSmof/nlcs:Geometry 
+                    some $msmof_geometry in //nlcs:MSmof[not(ma:is-verwijderd(.))]/nlcs:Geometry 
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($msmof_geometry))
                 )
                 or
                 (
-                    some $eaardmof_geometry in //nlcs:Eaardmof/nlcs:Geometry
+                    some $eaardmof_geometry in //nlcs:Eaardmof[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($eaardmof_geometry))
                 )
                 or
                 (
-                    some $eaardpen_geometry in //nlcs:Eaardpen/nlcs:Geometry
+                    some $eaardpen_geometry in //nlcs:Eaardpen[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-connected-to-point($end_point, ma:parse-point($eaardpen_geometry))
                 )
                 or
                 (
-                    some $msstation_geometry in //nlcs:MSstation/nlcs:Geometry
+                    some $msstation_geometry in //nlcs:MSstation[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($end_point, ma:parse-area($msstation_geometry))
                 )
                 or
                 (
-                    some $lskast_geometry in //nlcs:LSkast/nlcs:Geometry
+                    some $lskast_geometry in //nlcs:LSkast[not(ma:is-verwijderd(.))]/nlcs:Geometry
                     satisfies ma:point-touches-area($end_point, ma:parse-area($lskast_geometry))
                 )
             "/>
