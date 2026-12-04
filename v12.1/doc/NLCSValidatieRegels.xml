@@ -592,6 +592,8 @@
 				
 				*Indien het een LSkabel betreft met Subnettype = AANSLUITNET is Inmeetwijze "Meetlint" ook toegestaan. 
 				Dit scenario wordt apart gevalideerd om onderscheid te kunnen maken in het niveau (ernst) van de regel. Zie R.38 voor meer details.
+				
+				Een ontbrekende of lege Inmeetwijze wordt niet door deze regel gemeld, maar door R.6.
 			</definitie>
 			<validatieObjecten>
 				<validatieObject><naam>LSkabel</naam></validatieObject>
