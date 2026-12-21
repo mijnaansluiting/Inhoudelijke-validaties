@@ -1,5 +1,16 @@
 # Update Log
 
+## 2026-12-02
+* **Update**: `ma:buffer-line` (`geometry_functions.xsl`) now uses `idiv`
+  instead of `div` for its two `to` ranges. In SaxonJS, `count(…) div 2` is
+  an `xs:decimal`, which `to` rejects (`XPTY0004`). R.36, R.43 and R.4-A
+  could crash in SaxonJS, and R.36 did in the Node.js example, while Saxon
+  for Java and saxonche passed. In SaxonJS, 24 of the 48 R.4/R.36/R.43
+  fixtures crashed before the fix; all pass after it.
+  Added the decision [integer-division-idiv](./decisions/integer-division-idiv.md)
+  and updated [R.36](./rules/R.36.md), [R.43](./rules/R.43.md) and
+  [xsl-function-libraries](./architecture/xsl-function-libraries.md).
+
 ## 2026-12-01
 * **Update**: objects with Status VERWIJDERD no longer count as connected:
   the connectivity index leaves them out (R.20, R.22, R.23, R.25, R.26,

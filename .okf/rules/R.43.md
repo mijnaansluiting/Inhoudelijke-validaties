@@ -6,7 +6,7 @@ resource: v12.1/rules/patterns/R.43.sch
 tags: geometrie
 generated:
   by: claude-code/opus-5-5
-  at: "2026-11-30T09:32:33Z"
+  at: "2026-12-02T12:56:21Z"
 sources:
   - id: catalog
     resource: "../../v12.1/doc/NLCSValidatieRegels.xml"
@@ -38,6 +38,10 @@ Aaanlegtechnieken and the objects near them.
   line is within `max_distance` (1 m) of the line of some Aaanlegtechniek in
   the file, using `ma:line-within-range-of-line`. The 1 m is hard-coded in the
   abstract pattern, not read from [sys-config](../config/sys-config.md).[^abstract-pattern]
+  Until 2026-12-02, `ma:line-within-range-of-line` failed with `XPTY0004` in
+  SaxonJS, not in Saxon for Java, whenever a file had an Aaanlegtechniek and
+  one of the other listed types; see
+  [integer-division-idiv](../decisions/integer-division-idiv.md).
 - The segment check is `ma:line-segments-not-meeting-length-demands`, the same
   function R.4-A uses. The assert `line-geometry-line-segments-meet-length-demand`
   emits `line-segment-measurement-incorrect` and reports the offending segments

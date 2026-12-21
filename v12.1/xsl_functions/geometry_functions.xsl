@@ -383,7 +383,7 @@
         </variable>
 
         <variable name="left_bounds" as="array(xs:double)*">
-            <for-each select="1 to count($left_bounds_segments) div 2">
+            <for-each select="1 to count($left_bounds_segments) idiv 2">
                 <variable name="index" select="."/>
                 <variable name="segment_index" select="$index * 2 - 1"/>
                 <variable name="bound_segment" select="subsequence($left_bounds_segments, $segment_index, 2)"/>
@@ -405,7 +405,7 @@
         </variable>
 
         <variable name="right_bounds" as="array(xs:double)*">
-            <for-each select="1 to count($right_bounds_in_segments) div 2">
+            <for-each select="1 to count($right_bounds_in_segments) idiv 2">
                 <variable name="index" select="."/>
                 <variable name="segment_index" select="$index * 2 - 1"/>
                 <variable name="bound_segment" select="subsequence($right_bounds_in_segments, $segment_index, 2)"/>

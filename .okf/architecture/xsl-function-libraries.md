@@ -6,7 +6,7 @@ resource: v12.1/xsl_functions/
 tags: architecture, xslt
 generated:
   by: claude-code/opus-5-5
-  at: "2026-12-01T11:47:12Z"
+  at: "2026-12-02T12:56:21Z"
 sources:
   - resource: "../../v12.1/xsl_functions/"
     title: "v12.1/xsl_functions/"
@@ -30,6 +30,12 @@ so an inherited library still reads the catalog of the version being run;
 the release `dist/` mirrors this layout so the same paths resolve there.
 `version_functions.xsl` (version selection from `configuration/versions.xml`)
 lives in the same folder but is not included by any `main.sch`.
+
+The libraries have to run in every Saxon a consumer may use: Saxon for Java,
+SaxonC and SaxonJS. CI only runs Saxon for Java, which is more lenient than
+the spec in places. For example, it returns an integer from an exact `div`.
+Use `idiv` wherever a division must give an integer; see
+[integer-division-idiv](../decisions/integer-division-idiv.md).
 
 | File | Purpose |
 |---|---|
